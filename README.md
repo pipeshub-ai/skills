@@ -1,6 +1,6 @@
 # PipesHub agent skills
 
-Skills that teach AI agents to answer from your company's knowledge through [PipesHub](https://pipeshub.com): search, read, cite, and say plainly when nothing was found. They work with any agent that reads `SKILL.md` files, including OpenClaw, Hermes Agent and Claude Code.
+Skills that teach AI agents to answer from your company's knowledge through [PipesHub](https://pipeshub.com): search, read, cite, and say plainly when nothing was found. They work with Claude (Claude Code, claude.ai, Claude Desktop, the Claude API and the Agent SDK), OpenClaw, Hermes Agent, and any agent that reads `SKILL.md` files.
 
 | Skill | What it does |
 | --- | --- |
@@ -9,6 +9,14 @@ Skills that teach AI agents to answer from your company's knowledge through [Pip
 ## Install
 
 The skill needs the PipesHub MCP server connected to your agent: `https://app.pipeshub.com/mcp` for PipesHub Cloud, or `https://<your-host>/mcp` for a self-hosted PipesHub. Sign in with OAuth, and request only the read-only scopes listed in the skill.
+
+**Claude Code** (plugin: PipesHub connection and skill in one step)
+
+```text
+/plugin install pipeshub --marketplace pipeshub-ai/skills
+```
+
+Then run `/mcp` and sign in. For Claude, Claude Desktop, the Claude API and the Agent SDK, see the [Claude guide](docs/claude.md).
 
 **OpenClaw**
 
@@ -25,11 +33,19 @@ hermes skills install pipeshub-ai/skills/skills/pipeshub
 hermes chat -s pipeshub        # preload it, so the agent always follows it
 ```
 
-**Claude Code, Cursor, Codex and other agents (skills.sh)**
+**Cursor, Codex and other agents (skills.sh)**
 
 ```bash
 npx skills add pipeshub-ai/skills
 ```
+
+## What you can ask
+
+See the [use-case gallery](docs/use-cases.md) for 20 examples by role: HR, IT, sales, support, engineering and more, each with a prompt you can copy.
+
+## Does it help? We measured it
+
+On 16 realistic company questions, Claude with PipesHub answered every one correctly and with citations, while Claude without company access could answer none of the 26 that had an answer in the documents. On 500 PDF and Word files, PipesHub cost $0.024 per question, against $0.95 for pasting every document into the prompt. Method, scripts and every run are in [benchmark/](benchmark/README.md).
 
 ## Running one agent for several people
 

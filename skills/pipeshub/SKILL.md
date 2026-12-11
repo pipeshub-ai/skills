@@ -1,7 +1,7 @@
 ---
 name: pipeshub
 description: Answer questions from your company's own documents, wikis, tickets and chats through PipesHub, with citations, and only from what the signed-in person is allowed to see. Use when someone asks about internal policies, projects, customers, specs or "what do our docs say".
-version: 0.1.0
+version: 0.2.0
 author: PipesHub
 license: MIT
 homepage: https://pipeshub.com
@@ -24,6 +24,7 @@ If no `pipeshub_*` tools are available, help the user add the PipesHub MCP serve
 - Sign-in: OAuth in the browser. Request only these scopes:
   `offline_access semantic:write kb:read user:read connector:read conversation:chat`
 - OpenClaw: add it under `mcp.servers.pipeshub` with `transport: "streamable-http"` and `auth: "oauth"`. On a Gateway shared by several people, also set `oauth.identity: "per-requester"` so each person signs in as themselves.
+- Claude Code: `/plugin install pipeshub --marketplace pipeshub-ai/skills`, then `/mcp` to sign in. Claude and Claude Desktop: Settings → Connectors → Add custom connector.
 - Hermes: `hermes mcp add pipeshub --url https://app.pipeshub.com/mcp --auth oauth`, then `hermes mcp login pipeshub`.
 - Scripts with no person present: use a PipesHub personal access token as `Authorization: Bearer ${PIPESHUB_TOKEN}`. Never paste a token into chat or a config file; use the environment or a secrets file.
 
