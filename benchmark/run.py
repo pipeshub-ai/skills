@@ -87,8 +87,9 @@ if __name__ == "__main__":
     # Resuming reuses finished runs, so refuse to mix runs from a different model, question set or document set.
     def digest(folder):  # names and contents, so any edit to a document changes it
         h = hashlib.sha256()
-        for f in sorted(p for p in pathlib.Path(folder).iterdir() if p.is_file()):
-            h.update(f.name.encode() + b"\0" + hashlib.sha256(f.read_bytes()).digest())
+        root = pathlib.Path(folder)
+        for f in sorted(p for p in root.rglob("*") if p.is_file()):  # nested folders too: file search reaches them
+            h.update(str(f.relative_to(root)).encode() + b"\0" + hashlib.sha256(f.read_bytes()).digest())
         return h.hexdigest()
     ident = dict(model=a.model, questions=hashlib.sha256((HERE / "questions.json").read_bytes()).hexdigest(), docs=digest(a.docs), text=digest(a.text),
                  pipeshub_url=os.environ.get("PIPESHUB_URL", ""))

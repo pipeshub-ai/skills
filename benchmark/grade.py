@@ -26,7 +26,9 @@ def grade(r):
     ok = all(re.search(p, a, re.I) for p in q["req"])
     if ok and has(q.get("stale", []) + q.get("check", []), a):
         return "check"
-    return "correct" if ok else ("stale" if has(q.get("stale", []), a) else "wrong")
+    if ok:
+        return "correct"
+    return "stale" if has(q.get("stale", []), a) else ("check" if has(q.get("maybe", []), a) else "wrong")
 
 
 def load(args):

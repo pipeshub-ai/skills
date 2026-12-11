@@ -69,10 +69,13 @@
   "type": "lookup",
   "q": "What caused incident INC-2291?",
   "req": [
-   "expir"
+   "expir\\w*\\W+(\\w+\\W+){0,4}cert|cert\\w*\\W+(\\w+\\W+){0,8}expir"
   ],
   "check": [
    "(not|n't|never)\\s+(have\\s+|had\\s+|been\\s+)*expir"
+  ],
+  "maybe": [
+   "cert"
   ]
  },
  {
