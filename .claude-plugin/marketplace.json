@@ -1,0 +1,13 @@
+{
+  "name": "pipeshub",
+  "owner": { "name": "PipesHub", "url": "https://pipeshub.com" },
+  "metadata": { "description": "PipesHub plugins for Claude Code" },
+  "plugins": [
+    {
+      "name": "pipeshub",
+      "source": "./",
+      "description": "Company knowledge with citations: connects PipesHub (read-only) and adds the PipesHub skill.",
+      "category": "productivity"
+    }
+  ]
+}

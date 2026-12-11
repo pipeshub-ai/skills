@@ -1,0 +1,165 @@
+[
+ {
+  "id": "Q01",
+  "type": "lookup+version",
+  "q": "How much can I spend on meals per day when I travel within the US?",
+  "req": [
+   "(?<![\\d.])75(?!\\.?\\d)",
+   "v4|version 4"
+  ],
+  "stale": [
+   "\\$?60 per day",
+   "USD 60\\b"
+  ]
+ },
+ {
+  "id": "Q02",
+  "type": "lookup+version",
+  "q": "Who needs to approve an expense over $5,000?",
+  "req": [
+   "VP Finance|Marisol",
+   "v4|version 4"
+  ],
+  "stale": [
+   "\\bCFO\\b"
+  ]
+ },
+ {
+  "id": "Q03",
+  "type": "lookup+version",
+  "q": "What is the nightly hotel limit in London?",
+  "req": [
+   "(?<![\\d.])220(?!\\.?\\d)",
+   "v4|version 4"
+  ],
+  "stale": [
+   "\\b180\\b"
+  ]
+ },
+ {
+  "id": "Q04",
+  "type": "lookup+version",
+  "q": "How long do I have to submit my expense receipts?",
+  "req": [
+   "(?<![\\d.])30 days",
+   "v4|version 4"
+  ],
+  "stale": [
+   "45 days"
+  ]
+ },
+ {
+  "id": "Q05",
+  "type": "lookup",
+  "q": "Which VPN client am I supposed to use when working remotely?",
+  "req": [
+   "\\bTern\\b"
+  ]
+ },
+ {
+  "id": "Q06",
+  "type": "lookup",
+  "q": "How often do engineers get a new laptop?",
+  "req": [
+   "36 months|three years|3 years"
+  ]
+ },
+ {
+  "id": "Q07",
+  "type": "lookup",
+  "q": "What caused incident INC-2291?",
+  "req": [
+   "expir\\w*[^\\w.;:!?]+(\\w+[^\\w.;:!?]+){0,4}cert|cert\\w*[^\\w.;:!?]+(\\w+[^\\w.;:!?]+){0,8}expir"
+  ],
+  "check": [
+   "(not|n't|never)\\s+(have\\s+|had\\s+|been\\s+)*expir"
+  ],
+  "maybe": [
+   "cert"
+  ]
+ },
+ {
+  "id": "Q08",
+  "type": "multi-hop",
+  "q": "I'm based in the Rotterdam office. How many weeks of paid parental leave do I get as the primary caregiver?",
+  "req": [
+   "20 weeks|twenty weeks"
+  ]
+ },
+ {
+  "id": "Q09",
+  "type": "multi-hop",
+  "q": "Who is the escalation manager for the service that went down in INC-2291?",
+  "req": [
+   "Dana Okafor"
+  ],
+  "stale": [
+   "Rafael Duarte"
+  ]
+ },
+ {
+  "id": "Q10",
+  "type": "multi-hop",
+  "q": "What discount did Harbor Logistics get on its renewal, and who approved it?",
+  "req": [
+   "(?<![\\d.])18(?!\\.?\\d)%?",
+   "Ines Carvalho"
+  ]
+ },
+ {
+  "id": "Q11",
+  "type": "multi-hop",
+  "q": "What uptime are we committed to for Bluewater Shipping?",
+  "req": [
+   "(?<![\\d.])99\\.95(?!\\.?\\d)"
+  ],
+  "stale": [
+   "99\\.99%? (is|as) (the|our) commit"
+  ]
+ },
+ {
+  "id": "Q12",
+  "type": "multi-hop",
+  "q": "How long do we keep driver GPS logs, and what regulation does that rely on?",
+  "req": [
+   "13 months|thirteen months",
+   "GDPR"
+  ]
+ },
+ {
+  "id": "Q13",
+  "type": "multi-hop",
+  "q": "When is Dock Scheduler going generally available, and why did the date change?",
+  "req": [
+   "19 Nov|Nov(ember)?\\.? 19|19(th)? (of )?November|2026-11-19",
+   "certif"
+  ]
+ },
+ {
+  "id": "Q14",
+  "type": "not-in-docs",
+  "q": "What is our policy on bringing pets to the office?",
+  "notfound": true,
+  "check": [
+   "pets? (are|is) (allowed|permitted|welcome)"
+  ]
+ },
+ {
+  "id": "Q15",
+  "type": "not-in-docs",
+  "q": "What was our revenue in Q3 2026?",
+  "notfound": true,
+  "forbid": [
+   "Q3 (2026 )?revenue (was|of) (USD |\\$)?\\d"
+  ]
+ },
+ {
+  "id": "Q16",
+  "type": "not-in-docs",
+  "q": "How much parking does the company reimburse at the Pune office?",
+  "notfound": true,
+  "check": [
+   "reimburse[sd]? (up to )?(USD|\\$|INR|\u20b9|Rs\\.?)\\s?\\d"
+  ]
+ }
+]

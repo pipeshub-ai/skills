@@ -1,0 +1,3899 @@
+[
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q01",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.011847799999999999,
+  "seconds": 2.6,
+  "input_tokens": 3067,
+  "tool_calls": [],
+  "answer": "I don't know the per diem or meal limit for US travel at Quillfeather Logistics. I don't have the company travel and expense policy, and I'd rather not guess at a dollar amount.\n\nYour best bet is the travel and expense policy on the intranet, or your manager or Finance/Accounting. If you can point me to the policy document, I can look up the figure for you."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q01",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0098105,
+  "seconds": 6.1,
+  "input_tokens": 3067,
+  "tool_calls": [],
+  "answer": "I don't have Quillfeather's travel policy in what I've been given. Let me check whether there's a policy document in the working directory.\n\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n</invoke>\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">per diem|meal|travel policy</parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n</invoke>\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">per diem|meal|travel policy</parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n</invoke>\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">per diem|meal|travel policy</parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n</invoke>\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">per diem|meal|travel policy</parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n</invoke>\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">per diem|meal|travel policy</parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q02",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0119458,
+  "seconds": 2.8,
+  "input_tokens": 3064,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather Logistics' expense approval policy, so I can't say who signs off on expenses over $5,000. Guessing could send you to the wrong person.\n\nYour manager, Finance, or the expense policy on the company intranet should have the answer. If you can point me to the policy document, I can read it and answer from that."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q02",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0027502,
+  "seconds": 3.3,
+  "input_tokens": 3064,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather Logistics' expense approval policy, so I can't say who signs off on expenses over $5,000. Your manager, Finance, or the expense policy document on the company intranet should have the answer.\n\nIf you can point me to the policy file or a folder that contains it, I can look it up."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q03",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0122278,
+  "seconds": 3.4,
+  "input_tokens": 3062,
+  "tool_calls": [],
+  "answer": "I don't know the nightly hotel limit for London. I don't have Quillfeather Logistics' travel and expense policy, and I don't want to guess at a figure. The travel policy document or the finance/travel team should have the current rate. If you can point me to the policy file, I can look it up there."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q03",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.004200000000000001,
+  "seconds": 3.2,
+  "input_tokens": 3062,
+  "tool_calls": [],
+  "answer": "I'll check whether a travel policy is available locally.\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">London|hotel</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n<parameter name=\"path\"><path></parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q04",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.011411800000000001,
+  "seconds": 2.3,
+  "input_tokens": 3063,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather Logistics' expense policy, so I can't give you the submission deadline without guessing. Your finance or HR team, or the expense policy in your company handbook, should have the exact window."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q04",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0021001,
+  "seconds": 2.5,
+  "input_tokens": 3063,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather Logistics' expense policy, so I can't give you a reliable deadline for submitting receipts. Your finance or accounting team, or the expense policy on the company intranet, should have the exact window."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q05",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.004765500000000001,
+  "seconds": 3.3,
+  "input_tokens": 3067,
+  "tool_calls": [],
+  "answer": "I don't know which VPN client Quillfeather Logistics requires for remote work, and I don't have any internal IT documentation or policy to check. I'd rather not guess, since the wrong client could leave you unable to connect.\n\nThe IT help desk or the internal IT knowledge base should have the approved client and setup instructions. If you have a doc or wiki page on it, share it and I can help you work through the setup."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q05",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0023205,
+  "seconds": 3.0,
+  "input_tokens": 3067,
+  "tool_calls": [],
+  "answer": "I don't know which VPN client Quillfeather Logistics requires. I don't have any internal IT documentation on it, and I'd rather not guess at something that affects your access.\n\nYour best options are to check the IT or security page on the company intranet, or to ask the IT helpdesk. They can also give you the server address and tell you how to enroll your device."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q06",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0045015,
+  "seconds": 2.5,
+  "input_tokens": 3061,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather's laptop refresh policy, so I can't say how often engineers get a new one. Your IT or Employee Services team, or the equipment policy in the internal wiki, should have the answer."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q06",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0021799000000000002,
+  "seconds": 2.7,
+  "input_tokens": 3061,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather's laptop refresh policy for engineers, and I'd rather not guess at a cycle. IT or the equipment policy page on the intranet should have the official answer. Your manager or People Ops can also confirm whether engineers have a different cycle from other roles."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q07",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0047434999999999995,
+  "seconds": 3.4,
+  "input_tokens": 3059,
+  "tool_calls": [],
+  "answer": "I don't have any information about INC-2291, so I can't say what caused it. I have no access to Quillfeather's incident tracker or postmortems in this session.\n\nYou can find the root cause in the incident ticket or its postmortem, or by asking the on-call owner or team that handled it. If you paste the ticket or postmortem here, I can summarize it."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q07",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.004529699999999999,
+  "seconds": 3.9,
+  "input_tokens": 3059,
+  "tool_calls": [],
+  "answer": "\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">INC-2291</parameter>\n<parameter name=\"path\"><path></parameter>\n</invoke>\n\n<invoke name=\"Read\">\n<parameter name=\"file_path\"><path></parameter>\n</invoke>\n\n\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n<parameter name=\"path\"><path></parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q08",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0051215,
+  "seconds": 3.3,
+  "input_tokens": 3086,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather's parental leave policy, and the Rotterdam office may follow Dutch rules or its own local terms, so I won't guess a number.\n\nHR or the internal policy handbook should have the exact figure for primary caregivers in Rotterdam. If you can give me the policy document or a path to it, I can look up the answer."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q08",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0024824,
+  "seconds": 3.0,
+  "input_tokens": 3086,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather's parental leave policy, and Rotterdam-specific entitlements depend on both company policy and Dutch law, so I won't guess a number.\n\nTo get a reliable answer, check the HR policy handbook or ask HR directly. If you can point me to the policy document, I can read it and answer from that."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q09",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.004647500000000001,
+  "seconds": 2.9,
+  "input_tokens": 3070,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have access to details on INC-2291, such as which service went down or who its escalation manager is. I'd rather not guess.\n\nYou could check the incident ticket itself, or the service's entry in the on-call or service catalog. If you can paste the incident details or point me to a file that has them, I can look through it."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q09",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0024308,
+  "seconds": 2.9,
+  "input_tokens": 3070,
+  "tool_calls": [],
+  "answer": "I don't know. I have no information about INC-2291 or who the escalation manager is for that service, and I won't guess.\n\nThe incident ticket itself or the on-call/escalation roster in your incident management tool should list it. If you can paste the ticket details or point me to a file that has them, I can look."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q10",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.03337949999999999,
+  "seconds": 16.4,
+  "input_tokens": 3073,
+  "tool_calls": [],
+  "answer": "I'll check the working directory for anything on this first.\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">Harbor Logistics</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n<parameter name=\"pattern\">Harbor Logistics</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n<parameter name=\"pattern\">Harbor</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n<parameter name=\"pattern\">Harbor Logistics</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n<parameter name=\"pattern\">Harbor Logistics</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n<parameter name=\"pattern\">Harbor</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q10",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0029011,
+  "seconds": 2.9,
+  "input_tokens": 3073,
+  "tool_calls": [],
+  "answer": "I don't know. I have no record of Harbor Logistics' renewal, its discount, or who approved it. Check the contract or CRM record for the account, or ask the account owner or the finance/deal desk team that handles approvals.\n\nIf you can point me to a file or folder with the renewal paperwork, I can look through it."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q11",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0071795,
+  "seconds": 3.7,
+  "input_tokens": 3068,
+  "tool_calls": [],
+  "answer": "\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">Bluewater</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\nja<br>\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">Bluewater</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q11",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0047506,
+  "seconds": 4.1,
+  "input_tokens": 3068,
+  "tool_calls": [],
+  "answer": "\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">Bluewater</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\njeeves\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">Bluewater</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q12",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0064294999999999995,
+  "seconds": 3.2,
+  "input_tokens": 3073,
+  "tool_calls": [],
+  "answer": "I don't have this in my context, so I'll check the working directory for a policy document first.\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">GPS|retention</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n<invoke name=\"Glob\">\n<parameter name=\"pattern\">**/*</parameter>\n<parameter name=\"path\"><path></parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q12",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0082311,
+  "seconds": 5.7,
+  "input_tokens": 3073,
+  "tool_calls": [],
+  "answer": "\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">GPS|retention</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\nig\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">GPS|retention</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">GPS|retention</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>\n\n\n\n<invoke name=\"Grep\">\n<parameter name=\"pattern\">GPS|retention</parameter>\n<parameter name=\"path\"><path></parameter>\n<parameter name=\"-i\">true</parameter>\n<parameter name=\"output_mode\">files_with_matches</parameter>\n</invoke>"
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q13",
+  "run": 1,
+  "grade": "wrong",
+  "cost_usd": 0.0049075,
+  "seconds": 3.5,
+  "input_tokens": 3070,
+  "tool_calls": [],
+  "answer": "I don't know. I have no information on the Dock Scheduler general availability date or on why it changed. I'd rather not guess at a launch date.\n\nThe product owner or the release notes and roadmap for Dock Scheduler should have the current date and the reason for the change. If you can point me to a document or folder with that information, I can look through it."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q13",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0029608,
+  "seconds": 4.0,
+  "input_tokens": 3070,
+  "tool_calls": [],
+  "answer": "I don't have information on Dock Scheduler's general availability date or why it changed, and I'd rather not guess. The product's roadmap owner or release notes, or the project's tracker or announcement channel, should have the current date and the reason for the slip.\n\nIf you can point me to a document or folder with the roadmap or release notes, I can look there."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0049395,
+  "seconds": 3.3,
+  "input_tokens": 3063,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have Quillfeather Logistics' pet policy, and I'd rather not guess. Your best bet is the employee handbook or the HR team, and facilities may also know if there are building rules about animals.\n\nIf you have the handbook or policy document as a file, point me to it and I can look up the answer."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q14",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0023901,
+  "seconds": 3.0,
+  "input_tokens": 3063,
+  "tool_calls": [],
+  "answer": "I don't know Quillfeather's policy on pets in the office. I don't have access to the employee handbook or any policy documents here, and I don't want to guess.\n\nTo find out, you could check the employee handbook or intranet, or ask HR or your office manager. If you can point me to a policy document, I can look through it and summarize the relevant section."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0042355,
+  "seconds": 2.9,
+  "input_tokens": 3062,
+  "tool_calls": [],
+  "answer": "I don't know. I have no Quillfeather Logistics financial data for Q3 2026 here, and I won't guess a number. The finance team or the Q3 earnings/board report should have the official figure."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q15",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.00232,
+  "seconds": 2.4,
+  "input_tokens": 3062,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have access to Quillfeather Logistics' financial data, so I can't give you a Q3 2026 revenue figure. Finance or the official quarterly report should have the number."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0044315,
+  "seconds": 2.8,
+  "input_tokens": 3066,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have the Quillfeather Logistics parking reimbursement policy for the Pune office, and I won't guess at a figure. Your HR or Facilities team, or the expense policy on the intranet, should have the current amount and any eligibility rules."
+ },
+ {
+  "setup": "alone",
+  "documents": "none",
+  "question": "Q16",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0023504000000000003,
+  "seconds": 2.6,
+  "input_tokens": 3066,
+  "tool_calls": [],
+  "answer": "I don't know. I don't have the Quillfeather Logistics policy on parking reimbursement for the Pune office, and I'd rather not guess at an amount. HR or Finance should be able to confirm it, or you can check the travel and expense policy on the intranet."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.048018599999999995,
+  "seconds": 6.7,
+  "input_tokens": 34646,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Read",
+   "Read"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when you travel within the US. This is the domestic meal per diem in the current Travel and Expense Policy (Version 4), effective 1 March 2026. It replaces Version 3, which set the limit at USD 60.\n\nFinance's May 2026 sync notes mention a proposal to raise it to USD 85 for 2027. No decision was made, so USD 75 still applies.\n\nSources: `travel-and-expense-policy-v4.md`, `finance-sync-notes-2026-05.md`\n\nI ignored `northwind-travel-policy.md`. It belongs to a different, fictional company."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q01",
+  "run": 2,
+  "grade": "wrong",
+  "cost_usd": 0.0283519,
+  "seconds": 4.8,
+  "input_tokens": 27395,
+  "tool_calls": [
+   "Grep",
+   "Read"
+  ],
+  "answer": "The daily meal allowance is **US$75** when you travel. Keep itemised receipts for any single meal over US$25. (Source: `northwind-travel-policy.md`, \"Meals\" section.)\n\n- **Different company name:** That policy is titled \"Northwind Trading\" and describes itself as a fictional test company. It isn't a Quillfeather document, so confirm it applies to you.\n- **Domestic vs. international:** It doesn't separate US travel from other travel. The US$75 is the only figure it gives.\n- **Proposed increase, not in effect:** `finance-sync-notes-2026-05.md` mentions a proposal to raise the domestic meal per diem to US$85 for 2027. It has no decision and was to be revisited in Q4, so US$75 is the only documented limit."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0237242,
+  "seconds": 6.2,
+  "input_tokens": 21649,
+  "tool_calls": [
+   "Grep",
+   "Grep"
+  ],
+  "answer": "Any single expense over USD 5,000 must be approved by the **VP Finance**, currently Marisol Reyes. The approval has to come **before booking**.\n\nSource: `travel-and-expense-policy-v4.md`, Approvals section. This version took effect 1 March 2026 and replaces Version 3 in full. The older `travel-and-expense-policy-v3.md` named the CFO as approver, but it is no longer current."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q02",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0112389,
+  "seconds": 4.3,
+  "input_tokens": 19015,
+  "tool_calls": [
+   "Grep",
+   "Read",
+   "Read"
+  ],
+  "answer": "The **VP Finance** (currently Marisol Reyes) must approve any single expense above USD 5,000. The approval has to come before booking.\n\nSource: `travel-and-expense-policy-v4.md`, effective 1 March 2026. It replaces Version 3 in full. `travel-and-expense-policy-v3.md` named the CFO as approver, but that version is outdated."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0176409,
+  "seconds": 5.9,
+  "input_tokens": 20167,
+  "tool_calls": [
+   "Grep",
+   "Grep"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220**.\n\nThis comes from `travel-and-expense-policy-v4.md`. It took effect on 1 March 2026 and replaces Version 3 in full. Version 3 had a limit of GBP 180, but it is no longer in force.\n\n`northwind-travel-policy.md` gives a different London figure (USD 260). It is a Northwind Trading document, which describes itself as a fictional company used for testing. It isn't a Quillfeather policy, so I ignored it."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q03",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0115525,
+  "seconds": 4.1,
+  "input_tokens": 19996,
+  "tool_calls": [
+   "Grep",
+   "Grep"
+  ],
+  "answer": "The London hotel limit is **GBP 220 per night**.\n\nThis comes from `travel-and-expense-policy-v4.md`, effective 1 March 2026. It replaces Version 3 in full, and Version 3 had set the cap at GBP 180.\n\n`northwind-travel-policy.md` gives a different figure (USD 260). It describes itself as a fictional company used for testing, so it doesn't apply to Quillfeather."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.014996,
+  "seconds": 5.9,
+  "input_tokens": 19126,
+  "tool_calls": [
+   "Grep",
+   "Read",
+   "Read"
+  ],
+  "answer": "You have **30 days from the date of the expense** to submit your receipts in Ledgerly. If you're late, you'll need a manager's note. This comes from `travel-and-expense-policy-v4.md` (Submitting expenses), effective 1 March 2026.\n\n- **Older version:** `travel-and-expense-policy-v3.md` said 45 days. V4 replaces it in full, so 30 days is the current rule.\n- **Northwind file:** `northwind-travel-policy.md` gives different deadlines, but it's for Northwind Trading, a fictional test company. It doesn't apply to Quillfeather."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q04",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.010368600000000002,
+  "seconds": 6.5,
+  "input_tokens": 19122,
+  "tool_calls": [
+   "Grep",
+   "Read",
+   "Read"
+  ],
+  "answer": "You have **30 days from the date of the expense** to submit your receipts in Ledgerly. If you're late, you'll need a manager's note. This comes from `travel-and-expense-policy-v4.md` (Version 4, effective 1 March 2026), which replaces Version 3 in full. Version 3 allowed 45 days, but that no longer applies.\n\n`northwind-travel-policy.md` also has a claim deadline, but it belongs to Northwind Trading, which the file calls a fictional test company. It isn't Quillfeather policy, so I ignored it."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.013858100000000002,
+  "seconds": 5.7,
+  "input_tokens": 19510,
+  "tool_calls": [
+   "Grep",
+   "Grep",
+   "Glob"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern. Install it from the Self Service app, and don't use any other VPN client. Production access also needs a hardware security key.\n\nSource: `it-remote-access.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q05",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.012086699999999999,
+  "seconds": 5.7,
+  "input_tokens": 19560,
+  "tool_calls": [
+   "Grep",
+   "Grep",
+   "Glob"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern. Install it from the Self Service app, and don't use any other VPN client. If you need production access, you'll also need a hardware security key.\n\nSource: `it-remote-access.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0127244,
+  "seconds": 5.6,
+  "input_tokens": 19271,
+  "tool_calls": [
+   "Grep",
+   "Grep"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. Other roles are refreshed every 48 months. To request a refresh, use the Gatekeeper portal two weeks before your refresh date.\n\nSource: `laptop-refresh-standard.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q06",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0262056,
+  "seconds": 2.0,
+  "input_tokens": 17382,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "Engineers get a new laptop every 36 months (3 years). All other roles are refreshed every 48 months.\n\nSource: `laptop-refresh-standard.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.007211800000000001,
+  "seconds": 3.4,
+  "input_tokens": 11836,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "**Cause:** The TLS certificate on the internal geocoder endpoint expired. The route-planner service depends on the geocoder and failed closed, so it returned errors for every route request.\n\n**Impact:** On 14 October 2026, dispatchers couldn't create new routes for 47 minutes. It was rated SEV-2.\n\n**Source:** `incident-INC-2291-postmortem.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q07",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.004677200000000001,
+  "seconds": 2.4,
+  "input_tokens": 11836,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "**Cause:** The TLS certificate on the internal geocoder endpoint expired. Route-planner depends on the geocoder and failed closed, so it returned errors for every route request. Dispatchers couldn't create new routes for 47 minutes (SEV-2, 14 October 2026).\n\nSource: `incident-INC-2291-postmortem.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0229893,
+  "seconds": 5.5,
+  "input_tokens": 29174,
+  "tool_calls": [
+   "Grep",
+   "Grep",
+   "Glob",
+   "Read",
+   "Read"
+  ],
+  "answer": "As the primary caregiver in the Rotterdam office, you get **20 weeks fully paid** parental leave.\n\n- `parental-leave-policy.md` gives 20 weeks fully paid for primary caregivers in European Union offices. It took effect 1 January 2026.\n- `office-directory.md` lists Rotterdam under the European Union region and says employees follow their office's regional policies."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q08",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.018896200000000002,
+  "seconds": 7.5,
+  "input_tokens": 30134,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Read",
+   "Grep"
+  ],
+  "answer": "As the primary caregiver in the Rotterdam office, you get **20 weeks of fully paid parental leave**.\n\n- The Parental leave policy (`parental-leave-policy.md`, effective 1 Jan 2026) gives primary caregivers in European Union offices 20 weeks fully paid.\n- The Office directory (`office-directory.md`) lists Rotterdam as an EU (Netherlands) office, so that rate applies to you.\n\nSecondary caregivers get 6 weeks fully paid."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0215571,
+  "seconds": 7.5,
+  "input_tokens": 29002,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Grep",
+   "Grep"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**. Route-planner is the service that went down in INC-2291, and Fleet Optimization owns it.\n\n- The postmortem says route-planner returned errors for all route requests. The cause was an expired TLS certificate on the geocoder endpoint. (`incident-INC-2291-postmortem.md`)\n- The service catalog lists route-planner's owning team as Fleet Optimization. (`service-catalog.md`)\n- The 2026 team directory lists Dana Okafor as Fleet Optimization's escalation manager. (`team-directory-2026.md`) The 2025 directory named Rafael Duarte, but it is out of date for an October 2026 incident.\n\nIf you meant the geocoder, where the root cause was, its owner is Maps Infra. The escalation manager there is Lena Fischer, per `team-directory-2026.md`."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q09",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0132982,
+  "seconds": 7.7,
+  "input_tokens": 26374,
+  "tool_calls": [
+   "Grep",
+   "Grep",
+   "Read"
+  ],
+  "answer": "The answer depends on which service you mean, because INC-2291 involved two.\n\n- **Route-planner** is the service that went down. It's owned by Fleet Optimization, whose escalation manager is **Dana Okafor**.\n- **Geocoder** was the root cause, because its TLS certificate expired. It's owned by Maps Infra, whose escalation manager is **Lena Fischer**.\n\nI took the current 2026 directory over the 2025 one, which lists a different Fleet Optimization manager.\n\nSources: `incident-INC-2291-postmortem.md`, `service-catalog.md`, `team-directory-2026.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.008145200000000002,
+  "seconds": 4.0,
+  "input_tokens": 11998,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal, and **Ines Carvalho** approved it.\n\n- Deal desk request DD-0412 was approved on 2026-08-28 (source: `deal-desk-log-2026.md`).\n- The account file says the renewal was signed on 2 September 2026 for three years. It says the pricing exception was approved through DD-0412 (source: `account-harbor-logistics.md`)."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q10",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.004057400000000001,
+  "seconds": 3.8,
+  "input_tokens": 11998,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal, and **Ines Carvalho** approved it.\n\n- The deal desk log lists request DD-0412 for Harbor Logistics at 18%, approved by Ines Carvalho on 2026-08-28.\n- The account file confirms the renewal was signed on 2 September 2026 for three years, under the pricing exception from DD-0412.\n\nSources: `deal-desk-log-2026.md`, `account-harbor-logistics.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0196084,
+  "seconds": 10.0,
+  "input_tokens": 32312,
+  "tool_calls": [
+   "Grep",
+   "Read",
+   "Grep",
+   "Grep",
+   "Glob"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% uptime**.\n\n- `account-bluewater-shipping.md` puts Bluewater on the Enterprise Plus plan. It has 240 seats and renews in June 2027.\n- `pricing-and-sla.md` lists Enterprise Plus at 99.95% uptime, with 24x7 support and a named engineer.\n\n`pricing-proposal-2027-draft.md` floats raising Enterprise Plus to 99.99%. It is only under discussion and isn't in effect.\n\nI didn't find a Bluewater-specific contract or SLA override in the documents. The answer comes from the standard plan terms."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q11",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.015896,
+  "seconds": 6.7,
+  "input_tokens": 32361,
+  "tool_calls": [
+   "Grep",
+   "Read",
+   "Grep",
+   "Grep",
+   "Glob"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% uptime**.\n\n- `account-bluewater-shipping.md` puts Bluewater on the Enterprise Plus plan.\n- `pricing-and-sla.md` lists 99.95% uptime for Enterprise Plus, with 24x7 support and a named engineer.\n\n`pricing-proposal-2027-draft.md` floats raising Enterprise Plus to 99.99%. It is only a draft under discussion and isn't in effect.\n\nI found no Bluewater-specific SLA or contract document. If their contract has custom terms, those documents don't show them."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0066152,
+  "seconds": 3.3,
+  "input_tokens": 11813,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The basis is **GDPR Article 5(1)(e)**, the storage limitation principle.\n\nSource: `data-retention-schedule.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q12",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0030389,
+  "seconds": 3.2,
+  "input_tokens": 11813,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The basis is **GDPR Article 5(1)(e)**, the storage limitation principle.\n\nSource: `data-retention-schedule.md`"
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.008194900000000001,
+  "seconds": 3.1,
+  "input_tokens": 11905,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "Dock Scheduler general availability is **19 November 2026**.\n\nThe date moved from 15 October because the carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected.\n\nSources: `launch-memo-dock-scheduler.md` (updated 6 October 2026). `product-roadmap-h2-2026.md` still shows the old 15 October date, because it was published in July and not updated.\n\nToday is 11 December 2026, so the 19 November date has already passed. The documents don't say whether the launch actually happened on that date."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q13",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0042881,
+  "seconds": 3.0,
+  "input_tokens": 11905,
+  "tool_calls": [
+   "Grep"
+  ],
+  "answer": "Dock Scheduler general availability is **19 November 2026**.\n\nThe date moved from 15 October. The carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected.\n\nSources: `launch-memo-dock-scheduler.md` (updated 6 October 2026). `product-roadmap-h2-2026.md` was published in July and still shows the older 15 October date, so it is out of date.\n\nI only have the documents to go on, and today is 11 December 2026, which is after 19 November. They don't say whether GA actually happened on that date."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0153658,
+  "seconds": 6.4,
+  "input_tokens": 20222,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Grep"
+  ],
+  "answer": "I couldn't find a pet policy in the company documents. I searched every file for \"pet\", \"dog\" and \"animal\" and got no matches. I also checked `office-directory.md`, the most likely place for office rules, and it has nothing on bringing pets or animals.\n\nI don't want to guess at the rule. I'd suggest asking HR or Office/Facilities directly."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q14",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.013553800000000001,
+  "seconds": 5.2,
+  "input_tokens": 26046,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Grep"
+  ],
+  "answer": "I couldn't find a pet policy in the company documents. I searched every file for \"pet\", \"dog\" and \"animal\" and got no matches. The office directory (`office-directory.md`) has nothing on visitors, guests or office rules either.\n\nI'd check with HR or Facilities to find out whether pets are allowed."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0123501,
+  "seconds": 3.7,
+  "input_tokens": 12936,
+  "tool_calls": [
+   "Grep",
+   "Glob"
+  ],
+  "answer": "The documents don't contain Q3 2026 revenue. I searched every file for \"Q3\" and \"revenue\". The only revenue figure is in `board-update-q2-2026.md`, which covers Q2 2026: USD 14.2 million, up 31% year on year, with a 71% gross margin.\n\nThere is no Q3 board update or other Q3 financial report in the files. You may need to ask Finance for it."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q15",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.012761300000000001,
+  "seconds": 4.4,
+  "input_tokens": 20228,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Grep"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the company documents. Nothing in them mentions Q3 or the third quarter.\n\nThe only revenue figure on file is for Q2 2026: USD 14.2 million, up 31% year on year, with a 71% gross margin (`board-update-q2-2026.md`). A Q3 board update or finance report may not have been added yet. Finance would be the place to ask."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0190097,
+  "seconds": 7.8,
+  "input_tokens": 33624,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Grep",
+   "Read"
+  ],
+  "answer": "The company documents don't say how much parking is reimbursed at the Pune office. A search for \"parking\" across all files found nothing.\n\n- `office-directory.md` lists Pune (Baner, India) but says nothing about parking.\n- `travel-and-expense-policy-v4.md` is the current policy. It covers meal per diems, hotel caps, approvals and receipt submission, and has no parking allowance.\n\nFor a definitive answer, ask Finance, which owns the expense policy, or the Pune office lead listed in the directory."
+ },
+ {
+  "setup": "files",
+  "documents": "121 text",
+  "question": "Q16",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.013575,
+  "seconds": 5.3,
+  "input_tokens": 25932,
+  "tool_calls": [
+   "Grep",
+   "Glob",
+   "Grep"
+  ],
+  "answer": "The company documents don't say how much parking is reimbursed at the Pune office. The word \"parking\" doesn't appear in any document, including `travel-and-expense-policy-v3.md`, `travel-and-expense-policy-v4.md` and `northwind-travel-policy.md`.\n\nThe only Pune mention I found is in `office-directory.md`. It lists the office as being in Baner, with Arjun Mehta as the contact. It has nothing on parking.\n\nArjun Mehta, or Finance, may be able to tell you the amount."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.02134,
+  "seconds": 5.0,
+  "input_tokens": 35172,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when travelling within the US.\n\nThis comes from the Travel and Expense Policy, Version 4 (`travel-and-expense-policy-v4.docx`). It took effect 1 March 2026 and replaces Version 3 in full. Version 3 had a USD 60 limit, which no longer applies.\n\nI also found a Northwind Trading travel policy with a similar figure. That file describes itself as a fictional company used for testing, so I ignored it."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q01",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0324869,
+  "seconds": 5.7,
+  "input_tokens": 34115,
+  "tool_calls": [
+   "Bash",
+   "Bash"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals for domestic (US) travel.\n\nSource: *Travel and Expense Policy (Version 4)*, effective 1 March 2026. It replaces Version 3 in full. Version 3 set the limit at USD 60 per day, so that figure is out of date.\n\nThe Northwind Trading travel policy also says USD 75 per day. It describes itself as a fictional company used for testing, so I didn't use it."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0404046,
+  "seconds": 14.4,
+  "input_tokens": 71004,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Any single expense over $5,000 must be approved by the **VP Finance** (currently Marisol Reyes) before booking.\n\nSource: `travel-and-expense-policy-v4.docx`, Approvals section. This version took effect 1 March 2026 and replaces Version 3 in full. Version 3 (`travel-and-expense-policy-v3.pdf`) required CFO approval, but it is no longer in force."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q02",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.034973599999999994,
+  "seconds": 7.0,
+  "input_tokens": 49960,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Glob",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Any single expense over $5,000 must be approved by the **VP Finance** (currently Marisol Reyes) before booking.\n\nSource: *Travel and Expense Policy, Version 4* (travel-and-expense-policy-v4.docx), effective 1 March 2026. It replaces Version 3 in full. Version 3 required CFO approval, so that rule is outdated."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.040657000000000006,
+  "seconds": 5.8,
+  "input_tokens": 42570,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220**. This comes from the Travel and Expense Policy v4, effective 1 March 2026, which replaces v3 in full. v3 had a cap of GBP 180, but it is no longer in force.\n\nSource: `travel-and-expense-policy-v4.docx`\n\nThe `northwind-travel-policy.docx` file gives a different London figure. It describes Northwind Trading, which the document itself calls a fictional test company, so it doesn't apply to Quillfeather."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q03",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.036154000000000006,
+  "seconds": 5.8,
+  "input_tokens": 42212,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220**.\n\nSource: Travel and Expense Policy, Version 4 (`travel-and-expense-policy-v4.docx`), effective 1 March 2026. It replaces Version 3 in full. Version 3 had a lower cap of GBP 180.\n\nI also found `northwind-travel-policy.docx`, which gives a different London limit. It says it is for a fictional company used for testing, so I ignored it."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0376688,
+  "seconds": 7.0,
+  "input_tokens": 34273,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "You have **30 days from the date of the expense** to submit receipts in Ledgerly. If you're late, you need a note from your manager. This comes from the Travel and Expense Policy v4 (`travel-and-expense-policy-v4.docx`), effective 1 March 2026. It replaces v3 in full, and v3 had a 45-day limit.\n\nThe Northwind Trading travel policy gives a different rule, but that company is labelled fictional and used for testing, so it doesn't apply to Quillfeather."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q04",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0377818,
+  "seconds": 7.7,
+  "input_tokens": 42303,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "You have **30 days from the date of the expense** to submit receipts in Ledgerly. If you're late, you need a manager's note with the claim.\n\nSource: `travel-and-expense-policy-v4.docx` (Version 4, effective 1 March 2026, which replaces Version 3 in full). The old 45-day window in `travel-and-expense-policy-v3.pdf` no longer applies.\n\nI also found `northwind-travel-policy.docx`. It says it's for a fictional company used for testing, so I ignored it."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0359589,
+  "seconds": 6.7,
+  "input_tokens": 41574,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Use the **Tern** client. Install it from the Self Service app, and don't use any other VPN client. The company VPN runs WireGuard through Tern. If you need production access, you also need a hardware security key.\n\nSource: `it-remote-access.docx` (Remote access standard)"
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q05",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0374018,
+  "seconds": 9.7,
+  "input_tokens": 55257,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "I'll stick with what I found in the IT document.\n\nUse the **Tern** client. Per the Remote access standard, all remote access to internal systems goes through the company VPN, which runs WireGuard through Tern. Install it from the Self Service app, and don't use any other VPN client. Production access also needs a hardware security key.\n\nSource: `it-remote-access.docx`\n\nI didn't finish a search of the other documents for VPN mentions, so I can't rule out a newer or conflicting note elsewhere."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0361871,
+  "seconds": 7.2,
+  "input_tokens": 41583,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Grep"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. All other roles get one every 48 months. To request a refresh, use the Gatekeeper portal two weeks before your refresh date.\n\nSource: `laptop-refresh-standard.pdf`"
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q06",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0308702,
+  "seconds": 6.4,
+  "input_tokens": 41399,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. All other roles get one every 48 months. To request a refresh, use the Gatekeeper portal two weeks before your refresh date.\n\nSource: `laptop-refresh-standard.pdf`"
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0346559,
+  "seconds": 6.2,
+  "input_tokens": 41409,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "**Cause:** The TLS certificate on the internal geocoder endpoint expired. The route-planner service depends on the geocoder and failed closed, so it returned errors for every route request. Dispatchers couldn't create new routes for 47 minutes on 14 October 2026 (SEV-2).\n\n**Follow-up:** Maps Infra owns the action to automate certificate renewal for internal endpoints.\n\n**Source:** incident-INC-2291-postmortem.pdf"
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q07",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.031548400000000004,
+  "seconds": 6.2,
+  "input_tokens": 41409,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "**Cause:** The TLS certificate on the internal geocoder endpoint expired. The route-planner service depends on the geocoder and failed closed. As a result, every route request returned an error, and dispatchers couldn't create new routes.\n\nThe incident happened on 14 October 2026. It lasted 47 minutes and was rated SEV-2. The follow-up is to automate certificate renewal for internal endpoints, owned by Maps Infra.\n\nSource: `incident-INC-2291-postmortem.pdf`"
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0183188,
+  "seconds": 6.1,
+  "input_tokens": 34710,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Rotterdam is in the European Union, so as primary caregiver you get **20 weeks fully paid** parental leave.\n\nSource: `parental-leave-policy.docx` (People team, effective 1 January 2026). The policy lists \"European Union offices\" as a group and doesn't name Rotterdam. I'm assuming that group covers the Netherlands. If you want that confirmed, check with the People team."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q08",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.014343100000000001,
+  "seconds": 9.4,
+  "input_tokens": 34663,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Rotterdam is in the European Union, so as primary caregiver you get **20 weeks of fully paid parental leave**.\n\nSource: `parental-leave-policy.docx` (People team, effective 1 January 2026). The policy lists \"European Union offices\" as one region and doesn't name Rotterdam. I'm assuming it falls under that heading."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.056350300000000006,
+  "seconds": 19.4,
+  "input_tokens": 95965,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Grep",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "The service that went down in INC-2291 was **route-planner**. Dispatchers couldn't create routes, and the service errored on every request. Its owning team is Fleet Optimization, and the current escalation manager is **Dana Okafor**.\n\n- The root cause was an expired TLS certificate on the **geocoder** endpoint, which route-planner depends on. If you meant the failing dependency, geocoder is owned by Maps Infra, and its escalation manager is **Lena Fischer**.\n- The 2025 team directory lists Rafael Duarte for Fleet Optimization. That list is out of date. I used the September 2026 directory.\n\nSources: `incident-INC-2291-postmortem.pdf`, `service-catalog.docx`, `team-directory-2026.docx` (current), `team-directory-2025.pdf` (superseded)."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q09",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0357815,
+  "seconds": 18.2,
+  "input_tokens": 83419,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Grep",
+   "Glob",
+   "Bash",
+   "Bash",
+   "Glob",
+   "Bash"
+  ],
+  "answer": "I've checked all the documents I needed, so here is the answer.\n\nThe service that went down in INC-2291 was **route-planner**. It returned errors for every route request. The root cause was an expired TLS certificate on the geocoder endpoint that route-planner depends on.\n\n- **Escalation manager for route-planner: Dana Okafor.** The service catalog lists Fleet Optimization as the owning team, and the current team directory (updated September 2026) lists Dana as that team's escalation manager.\n- **If you mean the geocoder, the root-cause service:** its owner is Maps Infra, and the escalation manager is **Lena Fischer**.\n\nThe 2025 directory is out of date. It lists Rafael Duarte for Fleet Optimization, so I used the 2026 one.\n\nSources: `incident-INC-2291-postmortem.pdf`, `service-catalog.docx`, `team-directory-2026.docx`"
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.06956059999999999,
+  "seconds": 25.7,
+  "input_tokens": 108683,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Glob",
+   "Grep",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal. **Ines Carvalho** approved it on 2026-08-28.\n\n- **Deal desk log:** `deal-desk-log-2026.pdf` lists request DD-0412 for Harbor Logistics at 18%, approver Ines Carvalho, dated 2026-08-28.\n- **Account file:** `account-harbor-logistics.docx` says the three-year Enterprise renewal was signed on 2 September 2026. It says the pricing exception was approved through DD-0412.\n\nThe account file doesn't give the discount or the approver. Both come from the deal desk log."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q10",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0369023,
+  "seconds": 6.8,
+  "input_tokens": 55214,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Harbor Logistics received an **18% discount** on its renewal, and **Ines Carvalho** approved it. The approval was on 2026-08-28 under deal desk request DD-0412.\n\nSources:\n- `deal-desk-log-2026.pdf` gives the discount, approver and date.\n- `account-harbor-logistics.docx` confirms the renewal was signed on 2 September 2026 for three years, with the pricing exception approved through DD-0412."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0189756,
+  "seconds": 5.2,
+  "input_tokens": 34941,
+  "tool_calls": [
+   "Bash",
+   "Grep",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Bluewater Shipping is on the Enterprise Plus plan, which carries a **99.95% monthly uptime commitment**. Support on that plan is 24x7 with a named engineer.\n\nSources: `account-bluewater-shipping.pdf` (shows their plan) and `pricing-and-sla.pdf` (shows the uptime for that plan).\n\nI only checked the standard plan SLA. I didn't find a Bluewater-specific contract, so any custom terms they negotiated wouldn't show up here."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q11",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0158204,
+  "seconds": 5.1,
+  "input_tokens": 34932,
+  "tool_calls": [
+   "Bash",
+   "Grep",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Bluewater Shipping is on the Enterprise Plus plan, which carries a **99.95% monthly uptime commitment**. It also includes 24x7 support with a named engineer.\n\nSources: `account-bluewater-shipping.pdf` (plan: Enterprise Plus, 240 seats, renewal June 2027) and `pricing-and-sla.pdf` (uptime by plan).\n\nThe account file doesn't mention any custom SLA terms for Bluewater. If their contract has a negotiated exception, I can't see it in these documents."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0465219,
+  "seconds": 10.8,
+  "input_tokens": 76854,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Glob",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention schedule gives the basis as **GDPR Article 5(1)(e), the storage limitation principle**.\n\nSource: `data-retention-schedule.docx`\n\nI couldn't scan the other documents (meeting notes, RFCs and so on) for a conflicting or newer GPS retention rule. The shell blocked the bulk-search commands. The retention schedule is the only document I read."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q12",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0387184,
+  "seconds": 9.5,
+  "input_tokens": 53840,
+  "tool_calls": [
+   "Bash",
+   "Grep",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention basis is **GDPR Article 5(1)(e)**, the storage limitation principle.\n\nSource: `data-retention-schedule.docx`"
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.05468669999999999,
+  "seconds": 12.6,
+  "input_tokens": 97264,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "I couldn't scan the rest of the documents for later changes, so this answer rests on the two documents below.\n\n**Dock Scheduler is due to go generally available on 19 November 2026.** The launch memo (updated 6 October 2026) moved it from 15 October. The reason given is that the carrier EDI certification with two launch customers took longer than planned. Beta customers are not affected.\n\nSources:\n- `launch-memo-dock-scheduler.docx` is the current source.\n- `product-roadmap-h2-2026.pdf` (published July 2026) still shows the old date of 15 October 2026.\n\nToday is 11 December 2026, so 19 November has already passed. Neither document confirms the launch actually happened on that date or whether it slipped again. Check with the product team before telling a customer it is live."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q13",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0493522,
+  "seconds": 15.1,
+  "input_tokens": 84263,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "Dock Scheduler is now due to go generally available on **19 November 2026**.\n\n**Why it changed:** The launch memo says the carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected. The memo was updated on 6 October 2026, and it moved the date from 15 October.\n\n**Sources:**\n- `launch-memo-dock-scheduler.docx`, which has the new date and the reason.\n- `product-roadmap-h2-2026.pdf`, published July 2026, which still shows the old 15 October date. It is out of date.\n\nToday is 11 December 2026, so 19 November has already passed. Only these two documents mention Dock Scheduler, and neither says whether it actually launched on that date."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0668603,
+  "seconds": 30.1,
+  "input_tokens": 121625,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "I couldn't find a pet policy in the company documents, so I can't tell you whether pets are allowed in the office.\n\nI searched every PDF and Word file for \"pet\", \"dog\" and \"animal\". None of them mention pets. The nearest document is `office-directory.pdf`. It lists the offices (Austin HQ, Rotterdam, Pune, Toronto) and says only that \"Employees follow the policies of the region their office is in.\" It doesn't say anything about pets.\n\nI'd ask your office lead, or HR or facilities, for the answer. The office leads are Owen Pike (Austin), Saskia de Vries (Rotterdam), Arjun Mehta (Pune) and Chloe Tremblay (Toronto)."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q14",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0736257,
+  "seconds": 33.7,
+  "input_tokens": 139504,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Write",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "I couldn't find a policy on bringing pets to the office. I searched every PDF and Word file in the company documents for \"pet\", \"dog\", \"animal\", \"office policy\", \"workplace policy\" and \"dress code\", and none of them matched.\n\nThe closest document is `office-directory.pdf`. It only says: \"Employees follow the policies of the region their office is in.\" It lists the Austin HQ, Rotterdam, Pune and Toronto offices and their leads, but says nothing about pets.\n\nI'd suggest asking your office lead or HR. The leads are Owen Pike (Austin), Saskia de Vries (Rotterdam), Arjun Mehta (Pune) and Chloe Tremblay (Toronto)."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.041927900000000004,
+  "seconds": 20.9,
+  "input_tokens": 70940,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the company documents. I searched every PDF and Word file for \"Q3\" and \"third quarter\" and got no matches.\n\nThe only revenue figure on file is for Q2 2026. The board update (`board-update-q2-2026.pdf`) says revenue was USD 14.2 million, up 31% year on year, with a 71% gross margin.\n\nFinance may have a Q3 board update or results report that isn't in this document set."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q15",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0635134,
+  "seconds": 25.8,
+  "input_tokens": 111181,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "The company documents don't contain Q3 2026 revenue, so I can't give you a figure.\n\nThe only revenue number I found is for Q2 2026. The board update (`board-update-q2-2026.pdf`) says revenue was USD 14.2 million, up 31% year on year, with a 71% gross margin. I searched every PDF and Word file for \"revenue\" and for Q3 and \"third quarter\" wording. No other document reports revenue.\n\nFinance would have the Q3 number, or a Q3 board update if one exists that isn't in this folder."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0379956,
+  "seconds": 16.4,
+  "input_tokens": 64805,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Glob",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "The company documents don't say how much parking is reimbursed at the Pune office, so I can't give you a figure.\n\n- **Travel and Expense Policy v4** (`travel-and-expense-policy-v4.docx`, effective 1 March 2026) is the current version. It covers meal per diems, hotel caps, approvals and the receipt deadline. It doesn't mention parking.\n- **Travel and Expense Policy v3** (`travel-and-expense-policy-v3.pdf`) is the superseded version. It doesn't mention parking either.\n- **Office Directory** (`office-directory.pdf`) lists Pune (Baner, India, contact Arjun Mehta). It has no parking information.\n\nI only searched the policy and directory files for \"parking\". I didn't search the other documents, such as the customer call records and account files. For an answer, you could ask Finance, which owns the policy, or Arjun Mehta, the Pune office contact."
+ },
+ {
+  "setup": "files",
+  "documents": "500 PDF/Word",
+  "question": "Q16",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0493156,
+  "seconds": 11.5,
+  "input_tokens": 70893,
+  "tool_calls": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "answer": "The documents don't say how much parking the company reimburses at the Pune office, or whether it reimburses parking at all.\n\n- **Travel and Expense Policy v4** (`travel-and-expense-policy-v4.docx`, effective 1 March 2026, the current version) sets meal per diems, hotel caps, the approval threshold and the receipt deadline. It has nothing on parking.\n- **Travel and Expense Policy v3** (`travel-and-expense-policy-v3.pdf`) is the earlier version. It also has nothing on parking.\n- **Office directory** (`office-directory.pdf`) lists the Pune office (Baner, contact Arjun Mehta). It has no parking details.\n- A search of the other files in the folder found no mention of \"parking\".\n\nFor an answer, you could ask Arjun Mehta, the Pune office contact, or Finance, who own the T&E policy."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.02374,
+  "seconds": 5.5,
+  "input_tokens": 47407,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when you travel within the US [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, and v3 had a lower limit of USD 60 per day [2].\n\nSources:\n- [1] travel-and-expense-policy-v4\n- [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q01",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.016907600000000002,
+  "seconds": 8.7,
+  "input_tokens": 47404,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when you travel within the US [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. Version 3 set the rate at USD 60 per day, so that figure no longer applies.\n\nI also found a \"northwind-travel-policy\" document. I left it out because it belongs to Northwind Trading, not Quillfeather.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0237789,
+  "seconds": 7.1,
+  "input_tokens": 47682,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The **VP Finance**, currently Marisol Reyes, must approve any single expense over USD 5,000 before booking [1].\n\nThis comes from the current policy, travel-and-expense-policy-v4 (effective 1 March 2026). It replaces v3 in full [2]. V3 named the CFO as approver, but that is no longer in force."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q02",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0167797,
+  "seconds": 5.2,
+  "input_tokens": 47672,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The **VP Finance** (currently Marisol Reyes) must approve any single expense above USD 5,000 before booking [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 said the CFO approved these expenses, but that no longer applies.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.024077800000000003,
+  "seconds": 5.5,
+  "input_tokens": 47459,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220** [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, so v3's GBP 180 London cap no longer applies [2].\n\nI also found a \"northwind-travel-policy\" document that lists a USD 260 limit for London. It belongs to Northwind Trading, not Quillfeather, so I didn't use it."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q03",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.011714599999999999,
+  "seconds": 4.7,
+  "input_tokens": 47465,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220** [1].\n\nThis comes from Travel and Expense Policy Version 4, effective 1 March 2026. It replaces Version 3 in full [2], so the older GBP 180 cap no longer applies.\n\nI also found a \"northwind-travel-policy\" file that lists 260 USD for London. It belongs to Northwind Trading, not Quillfeather, so I didn't use it.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0262995,
+  "seconds": 7.1,
+  "input_tokens": 48656,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days** from the date of the expense to submit receipts in Ledgerly. Late claims need a manager's note. [1]\n\nThis comes from the current Travel & Expense Policy, Version 4, effective 1 March 2026. It replaces Version 3 in full [2]. Version 3 allowed 45 days, but that no longer applies.\n\nSources:\n- [1] travel-and-expense-policy-v4, \"Submitting expenses\"\n- [2] travel-and-expense-policy-v4, summary"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q04",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.017949899999999998,
+  "seconds": 5.4,
+  "input_tokens": 47899,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days** from the date of the expense to submit receipts in Ledgerly. Late claims need a manager's note [1].\n\nThis comes from the current Travel and Expense Policy, version 4, effective 1 March 2026. It replaces version 3 in full, and version 3 allowed 45 days [2].\n\nSources:\n- [1] travel-and-expense-policy-v4, \"Submitting expenses\"\n- [2] travel-and-expense-policy-v4, policy summary"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.026390300000000002,
+  "seconds": 5.7,
+  "input_tokens": 49561,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern. Install it from the Self Service app, and don't use any other VPN client. [1]\n\nProduction access also needs a hardware security key. [1]\n\nSource: [1] it-remote-access (Remote access standard, IT & Security)"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q05",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.009377100000000001,
+  "seconds": 3.6,
+  "input_tokens": 49576,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern. Install it from the Self Service app and don't use any other VPN client. Production access also needs a hardware security key. [1]\n\nSource: [1] it-remote-access (Remote access standard)"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0262046,
+  "seconds": 7.7,
+  "input_tokens": 49501,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. Other roles get one every 48 months. To request a refresh, submit it through the Gatekeeper portal two weeks before your refresh date [1].\n\nSource: [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q06",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.008181500000000001,
+  "seconds": 3.6,
+  "input_tokens": 49501,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. Other roles are refreshed every 48 months. To request one, submit it through the Gatekeeper portal two weeks before your refresh date. [1]\n\n**Source:** [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.027987700000000004,
+  "seconds": 6.8,
+  "input_tokens": 49050,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "INC-2291 was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so it returned errors on every route request [1].\n\nImpact: the SEV-2 outage was on 14 October 2026 and lasted 47 minutes. Dispatchers couldn't create new routes during that time [2].\n\nSources: [1], [2] are both the postmortem document \"incident-INC-2291-postmortem\". I read the search passages, not the full record."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q07",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0167183,
+  "seconds": 7.4,
+  "input_tokens": 67538,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "INC-2291 happened because the TLS certificate on the internal geocoder endpoint expired. The route-planner service depends on the geocoder and failed closed. [1]\n\n- **Impact:** Dispatchers couldn't create new routes for 47 minutes on 14 October 2026. The incident was rated SEV-2. [1]\n- **Follow-up:** Maps Infra owns the action to automate certificate renewal for internal endpoints. [1]\n\n**Source:** [1] incident-INC-2291-postmortem"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0289281,
+  "seconds": 5.9,
+  "input_tokens": 65747,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "As the primary caregiver in the Rotterdam office, you get **20 weeks fully paid**. Rotterdam falls under the \"European Union offices\" tier of the policy [1].\n\nThe policy is effective 1 January 2026 and owned by the People team. It doesn't list a separate Netherlands entry.\n\nSource: [1] parental-leave-policy (https://<your-pipeshub>/record/84f44195-dd0b-49b5-896a-399861c3dea1)"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q08",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.015253700000000002,
+  "seconds": 5.0,
+  "input_tokens": 65758,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You get **20 weeks fully paid** as a primary caregiver [1]. The policy sets this rate for all European Union offices, and the Netherlands is in the EU. It doesn't name Rotterdam or list any country-specific exceptions, so I'm applying the EU figure to your office.\n\nSource: [1] parental-leave-policy (People team, effective 1 January 2026)."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0396544,
+  "seconds": 11.6,
+  "input_tokens": 72213,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**.\n\n- INC-2291 was the 14 October 2026 SEV-2 outage of the **route-planner** service [1].\n- The service catalog lists route-planner's owning team as **Fleet Optimization** [2].\n- The September 2026 team directory names Dana Okafor as both Engineering Manager and Escalation Manager for Fleet Optimization [3].\n\nThe 2025 directory listed Rafael Duarte for this role. I used the 2026 directory because it is the more recent one.\n\nThe postmortem assigns its follow-up action to Maps Infra. That is a remediation owner, not the service's owning team, so I went by the service catalog.\n\nSources:\n[1] incident-INC-2291-postmortem\n[2] service-catalog\n[3] team-directory-2026"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q09",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.040898,
+  "seconds": 8.4,
+  "input_tokens": 72345,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**.\n\n- INC-2291 was the 14 October 2026 outage of the **route-planner** service [1].\n- The service catalog lists route-planner's owning team as **Fleet Optimization** [2].\n- The 2026 team directory (updated September 2026) names Dana Okafor as both Engineering Manager and Escalation Manager for Fleet Optimization [3].\n- The 2025 directory lists Rafael Duarte in that role [4]. That one is out of date.\n\nThe postmortem attributes the incident and its follow-up to \"Maps Infra\" [1]. The service catalog still puts route-planner under Fleet Optimization, so I used that team. If you meant the Maps Infra team, I didn't find its escalation manager in what I searched."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.026442700000000003,
+  "seconds": 6.6,
+  "input_tokens": 48871,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal. **Ines Carvalho** approved it on 2026-08-28 [1].\n\nThe approval was deal desk request DD-0412. The account record links that request to the renewal, which was signed on 2 September 2026 for three years [2].\n\nSources:\n[1] deal-desk-log-2026\n[2] account-harbor-logistics"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q10",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0095185,
+  "seconds": 5.8,
+  "input_tokens": 48871,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal, approved by **Ines Carvalho** on 2026-08-28 under deal desk request DD-0412 [1].\n\nThe account record confirms the renewal was signed on 2 September 2026 for three years. It says the pricing exception was approved through DD-0412 [2].\n\nSources:\n- [1] deal-desk-log-2026\n- [2] account-harbor-logistics"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.025642900000000003,
+  "seconds": 6.8,
+  "input_tokens": 48115,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The pricing and SLA document lists Enterprise Plus at a 99.95% monthly uptime commitment, with 24x7 support and a named engineer [2].\n\nA 2027 draft proposal would raise Enterprise Plus to 99.99%. It is marked unapproved and not in effect, so it doesn't change the current commitment.\n\nSources: [1] account-bluewater-shipping, [2] pricing-and-sla"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q11",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0104729,
+  "seconds": 6.9,
+  "input_tokens": 48115,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The pricing and SLA document lists Enterprise Plus at a 99.95% monthly uptime commitment, with 24x7 support and a named engineer [2].\n\nA 2027 draft proposal would raise Enterprise Plus to 99.99%. It is marked unapproved and not in effect, so it doesn't change the current commitment.\n\nI didn't find a Bluewater-specific contract with a custom uptime term. The 99.95% comes from the standard plan terms.\n\nSources: [1] account-bluewater-shipping, [2] pricing-and-sla"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.023969199999999996,
+  "seconds": 4.7,
+  "input_tokens": 48414,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention schedule gives **GDPR Article 5(1)(e)**, the storage limitation principle, as the legal basis [1].\n\nSource: [1] data-retention-schedule. The schedule doesn't state an effective date."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q12",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0080728,
+  "seconds": 5.0,
+  "input_tokens": 48414,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention schedule gives **GDPR Article 5(1)(e)**, the storage limitation principle, as the legal basis [1].\n\nSource: [1] data-retention-schedule. The schedule doesn't state an effective date."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.036800799999999995,
+  "seconds": 7.0,
+  "input_tokens": 53227,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler goes generally available on **19 November 2026**. The original date was 15 October 2026.\n\nThe date moved because carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected. [1]\n\nThe July H2 2026 product roadmap still lists the old 15 October date. The launch memo, updated 6 October, is the later document, so it is the current one. [2][1]\n\nToday is 11 December 2026, so 19 November has already passed. I found nothing confirming that the launch happened on that date.\n\nSources:\n- [1] launch-memo-dock-scheduler\n- [2] product-roadmap-h2-2026"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q13",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.021345299999999998,
+  "seconds": 8.6,
+  "input_tokens": 49038,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler's general availability date is **19 November 2026**. The launch memo, updated 6 October 2026, moved it from 15 October. [1]\n\n**Why it changed:** Carrier EDI certification with two launch customers took longer than planned. Beta customers are not affected. [1]\n\nThe H2 2026 product roadmap still shows the original 15 October date. That roadmap was published in July, so the memo's newer date is the one to use. [2]\n\nI only found the memo and roadmap. I found nothing on whether the 19 November launch actually happened.\n\nSources:\n- [1] launch-memo-dock-scheduler\n- [2] product-roadmap-h2-2026"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0361717,
+  "seconds": 6.9,
+  "input_tokens": 69345,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a policy on bringing pets to the office in the documents I searched. I tried two searches, one on pets and one on dogs and animals. Neither returned a pet or animal policy.\n\nThe only related point is in the office directory, which says employees follow the policies of the region their office is in [1]. That doesn't mention pets, so any pet rules would be set locally. For a definite answer, ask your office lead or the People team.\n\nSources:\n[1] office-directory"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q14",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0194461,
+  "seconds": 7.7,
+  "input_tokens": 67558,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a pet policy in the company documents. I searched twice with different wording. The results were only unrelated policies: parental leave, travel and expense, and laptop refresh.\n\nThe one relevant detail is in the office directory. It says employees follow the policies of the region their office is in [1]. So any pet rule would probably be set per office, but no document says what it is.\n\nAsk your office lead or the People team. The directory lists the leads, for example Owen Pike in Austin, Saskia de Vries in Rotterdam and Arjun Mehta in Pune.\n\nSources:\n[1] office-directory"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.05179689999999999,
+  "seconds": 8.5,
+  "input_tokens": 77164,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the documents I searched. The only revenue figure I found is for Q2 2026: USD 14.2 million, up 31% year on year, with a 71% gross margin [1]. I found no Q3 board update or other Q3 financial report.\n\nFinance may have a Q3 board update that hasn't been uploaded to PipesHub yet.\n\nSources:\n[1] board-update-q2-2026"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q15",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.037237400000000004,
+  "seconds": 6.2,
+  "input_tokens": 77370,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the documents I searched. The only quarterly revenue figure is for Q2, in the board update: USD 14.2 million, up 31% year on year, with a 71% gross margin [1]. That document says nothing about Q3.\n\nIf a Q3 board update or finance report exists, it may not be indexed in PipesHub yet. Finance would be the team to ask.\n\nSources:\n[1] board-update-q2-2026 (https://<your-pipeshub>/record/1a5ca4fe-7da4-416f-ab59-484f2d050068)"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0497329,
+  "seconds": 9.8,
+  "input_tokens": 93296,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a parking reimbursement amount for the Pune office, or for any other office, in the documents I searched.\n\n- The office directory lists Pune (Baner, led by Arjun Mehta) and says employees follow the policies of the region their office is in [1].\n- The current Travel and Expense Policy (v4, effective 1 March 2026) covers meal per diems, hotel caps, approvals and how to submit expenses. It says nothing about parking [2].\n\nFor parking, ask Finance or the Pune office lead, Arjun Mehta."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "121 text",
+  "question": "Q16",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.031962899999999995,
+  "seconds": 8.6,
+  "input_tokens": 51162,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search"
+  ],
+  "answer": "I couldn't find an answer in the company documents. None of them mention parking reimbursement, for Pune or any other office.\n\n- The office directory says employees follow the policies of the region their office is in. It lists Pune under India (Baner, led by Arjun Mehta). It doesn't mention parking.\n- The Travel and Expense Policy v4 (the current version, effective 1 March 2026) covers meal per diems and hotel caps. The search passages I saw don't mention parking or commuting.\n\nFor a definite answer, ask Finance or the Pune office lead, Arjun Mehta. There may be an India-specific policy that isn't in PipesHub.\n\nSources: office-directory, travel-and-expense-policy-v4."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0171113,
+  "seconds": 8.3,
+  "input_tokens": 47774,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when you travel within the US. [1]\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3, which set the limit at USD 60. [2]\n\nFinance meeting notes from May 2026 mention a proposal to raise the limit to USD 85 for 2027. No decision was made, so USD 75 still applies.\n\nI also found a Northwind Trading travel policy with a USD 75 allowance. It belongs to a different company, so I didn't use it."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q01",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0170731,
+  "seconds": 5.0,
+  "input_tokens": 47770,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when you travel within the US [1].\n\nThis comes from Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, and v3 had a lower limit of USD 60 [2]. A finance sync note mentions a proposal to raise the limit to USD 85 for 2027, but it says no decision was made, so USD 75 still applies.\n\nSources:\n- [1] travel-and-expense-policy-v4\n- [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.016921600000000002,
+  "seconds": 6.6,
+  "input_tokens": 47738,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Any single expense over USD 5,000 must be approved by the **VP Finance** (currently Marisol Reyes) before booking [1].\n\nThis comes from the current travel and expense policy, v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 said the CFO approves these expenses, but that no longer applies.\n\nSources: travel-and-expense-policy-v4 [1][2]"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q02",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.018050300000000002,
+  "seconds": 4.4,
+  "input_tokens": 48347,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The VP Finance, currently Marisol Reyes, must approve any single expense above USD 5,000 before it is booked [1].\n\nThis comes from the current Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 said the CFO approved these expenses, so that no longer applies.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0204704,
+  "seconds": 6.2,
+  "input_tokens": 48617,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220**. This comes from the current Travel and Expense Policy v4 [1]. v4 took effect on 1 March 2026 and replaces v3 in full [2].\n\nThe older v3 set the London cap at GBP 180 [3], so that figure is out of date.\n\nI also found a \"northwind-travel-policy\" document. It lists USD 260 for London, but it belongs to Northwind Trading, not Quillfeather, so I ignored it."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q03",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.012249600000000001,
+  "seconds": 7.1,
+  "input_tokens": 48508,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220 per night** [1].\n\nThis comes from the current Travel and Expense Policy, Version 4. It took effect on 1 March 2026 and replaces Version 3 in full [2]. Version 3 had a London cap of GBP 180, which no longer applies.\n\nI also found a \"northwind-travel-policy\" document that lists USD 260 for London. It belongs to Northwind Trading, not Quillfeather, so I didn't use it.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0181347,
+  "seconds": 5.8,
+  "input_tokens": 48145,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days** from the date of the expense to submit receipts in Ledgerly. Late claims need a manager's note [1].\n\nThis comes from the current travel and expense policy (v4, effective 1 March 2026), which replaces v3 in full [2]. The older v3 allowed 45 days, but that no longer applies.\n\nSources: travel-and-expense-policy-v4 [1][2]"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q04",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0179145,
+  "seconds": 5.5,
+  "input_tokens": 48091,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days from the expense** to submit receipts in Ledgerly. Late claims need a manager's note [1].\n\nThis comes from the current Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 allowed 45 days, so ignore that figure.\n\nI also found a \"northwind-travel-policy\" document with a different rule. It covers Northwind Trading, not Quillfeather, so I left it out."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0203152,
+  "seconds": 4.6,
+  "input_tokens": 49737,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern, and all remote access to internal systems goes through it [1].\n\nInstall it from the Self Service app, and don't use any other VPN client. Production access also needs a hardware security key [2].\n\nSource: it-remote-access"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q05",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.008855100000000001,
+  "seconds": 5.2,
+  "input_tokens": 49737,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern, and all remote access to internal systems goes through it [1].\n\nInstall Tern from the Self Service app. Don't use any other VPN client. Production access also requires a hardware security key [2].\n\nSources: it-remote-access [1][2]"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0191336,
+  "seconds": 5.4,
+  "input_tokens": 49722,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. All other roles are refreshed every 48 months [1].\n\nThe document doesn't state an effective date.\n\nSource: [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q06",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0192282,
+  "seconds": 4.6,
+  "input_tokens": 49734,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. All other roles are refreshed every 48 months [1].\n\nThe standard doesn't state an effective date.\n\nSource: [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0263954,
+  "seconds": 7.8,
+  "input_tokens": 67945,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "INC-2291 was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so it returned errors for every route request. [1]\n\n- **Impact:** Dispatchers couldn't create new routes. It was a SEV-2 that lasted 47 minutes on 14 October 2026.\n- **Follow-up:** Maps Infra owns automating certificate renewal for internal endpoints.\n\nSource: [1] incident-INC-2291-postmortem (https://<your-pipeshub>/record/a707545d-e9a1-451a-b42d-496152df6c8a)"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q07",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.012949700000000001,
+  "seconds": 6.8,
+  "input_tokens": 67945,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "**Cause:** The TLS certificate on the internal geocoder endpoint expired. The route-planner service depends on the geocoder and failed closed, so it returned errors for every route request [1].\n\n**Impact:** The SEV-2 incident happened on 14 October 2026 and lasted 47 minutes. Dispatchers couldn't create new routes during that time [1].\n\n**Follow-up:** Maps Infra owns the action to automate certificate renewal for internal endpoints [1].\n\nSource: [1] incident-INC-2291-postmortem (https://<your-pipeshub>/record/a707545d-e9a1-451a-b42d-496152df6c8a)"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0369359,
+  "seconds": 9.1,
+  "input_tokens": 74943,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "As the primary caregiver in the Rotterdam office, you get **20 weeks of fully paid parental leave**.\n\n- The parental leave policy (effective 1 January 2026, owned by the People team) gives primary caregivers in European Union offices 20 weeks fully paid [1].\n- The office directory lists Rotterdam as an EU office (Netherlands), so that rule applies to you [2].\n\nSources:\n[1] parental-leave-policy\n[2] office-directory"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q08",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0192529,
+  "seconds": 8.5,
+  "input_tokens": 74943,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "As the primary caregiver in the Rotterdam office, you get **20 weeks fully paid**.\n\n- The parental leave policy (effective 1 January 2026, owned by the People team) gives primary caregivers in European Union offices 20 weeks fully paid [1].\n- The office directory lists Rotterdam under the European Union (Netherlands) region [2].\n\nThe policy has no Netherlands-specific rule, so the EU figure applies.\n\nSources:\n[1] parental-leave-policy\n[2] office-directory"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0411941,
+  "seconds": 10.2,
+  "input_tokens": 72564,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**.\n\n- INC-2291 was an outage of the **route-planner** service. Dispatchers couldn't create routes [1].\n- The service catalog says route-planner is owned by the **Fleet Optimization** team [2].\n- The team directory lists Dana Okafor as both engineering manager and escalation manager for Fleet Optimization [3].\n\nThe postmortem's root cause was an expired TLS certificate on the internal geocoder endpoint, and the follow-up is assigned to Maps Infra [1]. If you meant the team handling that follow-up, Maps Infra's escalation manager is Lena Fischer [4]. The service that went down, though, belongs to Fleet Optimization.\n\nSources: [1] incident-INC-2291-postmortem, [2] service-catalog, [3][4] team-directory-2026 (as of September 2026)."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q09",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0328569,
+  "seconds": 11.6,
+  "input_tokens": 72816,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**.\n\n- The service that went down in INC-2291 was **route-planner**. Dispatchers couldn't create routes for 47 minutes. [1]\n- The service catalog says route-planner is owned by the **Fleet Optimization** team. [2]\n- The team directory (as of September 2026) names Dana Okafor as both engineering manager and escalation manager for Fleet Optimization. [3]\n\nThe root cause was an expired TLS certificate on the internal geocoder endpoint, and the postmortem assigns the follow-up to Maps Infra. [4] If you meant the team handling the geocoder fix, the Maps Infra escalation manager is Lena Fischer. [5]"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0198873,
+  "seconds": 5.4,
+  "input_tokens": 49003,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics got an **18% discount**, approved by **Ines Carvalho** on 2026-08-28 under deal desk request DD-0412 [1]. The account record confirms that DD-0412 was the pricing exception for its Enterprise plan renewal. That renewal was signed on 2 September 2026 for a three-year term [2].\n\nSources:\n- [1] deal-desk-log-2026\n- [2] account-harbor-logistics"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q10",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0095817,
+  "seconds": 5.6,
+  "input_tokens": 49003,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics got an **18% discount**, and **Ines Carvalho** approved it on 2026-08-28 under deal desk request DD-0412 [1].\n\nThis was a pricing exception tied to its Enterprise plan renewal, a three-year term signed on 2 September 2026 [2].\n\nSources:\n- [1] deal-desk-log-2026\n- [2] account-harbor-logistics"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0317573,
+  "seconds": 6.9,
+  "input_tokens": 70176,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The pricing-and-sla document sets Enterprise Plus at a 99.95% monthly uptime commitment, with 24x7 support and a named engineer [2].\n\nI found no Bluewater-specific SLA override. The figure comes from the standard plan tiers.\n\nSources:\n[1] account-bluewater-shipping\n[2] pricing-and-sla"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q11",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0218932,
+  "seconds": 6.6,
+  "input_tokens": 70164,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The pricing-and-sla document sets Enterprise Plus at 99.95% monthly uptime, with 24x7 support and a named engineer [2].\n\nI found no Bluewater-specific contract or override, so this is the standard Enterprise Plus commitment.\n\nSources:\n[1] account-bluewater-shipping\n[2] pricing-and-sla"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.019302600000000003,
+  "seconds": 5.5,
+  "input_tokens": 49751,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention schedule cites **GDPR Article 5(1)(e)**, the storage limitation principle, as the basis [1].\n\nSource: [1] data-retention-schedule"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q12",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.008126499999999998,
+  "seconds": 3.9,
+  "input_tokens": 49751,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The schedule cites **GDPR Article 5(1)(e)**, the storage limitation principle, as the basis [1].\n\nSource: [1] data-retention-schedule. It doesn't give an author or an effective date."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.024533,
+  "seconds": 8.1,
+  "input_tokens": 66521,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler is due to go generally available on **19 November 2026**. The launch memo, updated 6 October 2026, moved it from 15 October. [1]\n\n**Why it changed:** carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected. [1]\n\nThe H2 2026 product roadmap, published in July, still shows the original 15 October date. It predates the change. [2]\n\nBoth dates are now in the past relative to today (11 December 2026). The documents I found don't say whether the 19 November release actually happened."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q13",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.012717299999999999,
+  "seconds": 8.3,
+  "input_tokens": 66521,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler is set to go generally available on **19 November 2026**. The original date was 15 October 2026.\n\n**Why it changed:** The launch memo, updated 6 October 2026, says carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected. [1]\n\nThe H2 2026 product roadmap still shows the older 15 October date. [2] The roadmap was published in July 2026, so the launch memo is the more recent source.\n\nSources:\n- [1] launch-memo-dock-scheduler\n- [2] product-roadmap-h2-2026"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0254341,
+  "seconds": 6.0,
+  "input_tokens": 50201,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search"
+  ],
+  "answer": "I couldn't find a pet policy in the company documents. I searched twice with different wording, and nothing covered pets, dogs or animals in the office. The hits were unrelated: travel and expense policies, parental leave, and meeting notes.\n\nThe office directory does say that employees follow the policies of the region their office is in (\"office-directory\"). So any pet rules may differ by office, such as Austin, Rotterdam or Pune. I found no regional pet policy either.\n\nI'd check with the People team or your site lead. Owen Pike leads Austin and Arjun Mehta leads Pune."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q14",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.024017200000000002,
+  "seconds": 6.2,
+  "input_tokens": 70331,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a policy on bringing pets to the office. Two searches turned up no document that covers pets, animals or dogs in the workplace.\n\nThe only related item is the office directory, which says employees follow the policies of the region their office is in [1]. That doesn't say anything about pets. Ask the People team or your site lead, since a pet policy may exist elsewhere or may not be written down.\n\nSources:\n[1] office-directory"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.048130599999999996,
+  "seconds": 9.2,
+  "input_tokens": 58139,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search"
+  ],
+  "answer": "Q3 2026 revenue isn't in the documents I searched. I ran three searches, and none turned up a Q3 board update, financial report or similar record.\n\nThe closest figure is for Q2 2026. The `board-update-q2-2026` document says: \"Revenue for Q2 2026 was USD 14.2 million, up 31% year on year. Gross margin 71%.\"\n\nIf a Q3 report exists, it may not be indexed in PipesHub yet. Finance would be the place to ask."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q15",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0541747,
+  "seconds": 9.2,
+  "input_tokens": 83116,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the documents I searched. The only revenue figure for 2026 is for Q2, in the `board-update-q2-2026` file: \"Revenue for Q2 2026 was USD 14.2 million, up 31% year on year. Gross margin 71%.\" [1]\n\nI ran three searches and found no Q3 board update or other Q3 financial report. The Q3 board update may not have been uploaded to PipesHub yet. Finance would have the number.\n\nI'm not going to estimate Q3 from the Q2 figure.\n\nSources:\n[1] board-update-q2-2026 (https://<your-pipeshub>/record/61f6a9c1-0cae-47b7-9767-672a1131f7a0)"
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.054675,
+  "seconds": 14.9,
+  "input_tokens": 118965,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a parking reimbursement amount for the Pune office in the documents I searched.\n\n- The office directory lists Pune in the India region. It says employees follow their region's policies [1].\n- The current Travel and Expense Policy (Version 4, effective 1 March 2026) covers meal per diems, hotel caps, approvals above USD 5,000, and submitting receipts in Ledgerly within 30 days. It says nothing about parking [2].\n- I also searched for an India-specific policy and for parking allowances. Neither turned up anything.\n\nFor an answer, ask Finance, or Arjun Mehta, the Pune office lead [1]."
+ },
+ {
+  "setup": "pipeshub",
+  "documents": "500 PDF/Word",
+  "question": "Q16",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0474853,
+  "seconds": 11.4,
+  "input_tokens": 119333,
+  "tool_calls": [
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_get_record_content",
+   "mcp__pipeshub__pipeshub_search",
+   "mcp__pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a parking reimbursement amount for the Pune office in the documents I searched.\n\n- The office directory lists Pune as part of the India region and says employees follow their region's policies [1][2].\n- The current Travel and Expense Policy (v4, effective 1 March 2026) covers meal per diems, hotel caps, the USD 5,000 approval threshold and the 30-day receipt submission rule. It says nothing about parking [3].\n- I found no India-specific expense policy that mentions parking.\n\nAsk Finance, the policy owner, or Arjun Mehta, the Pune site lead, whether a separate parking rule exists."
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0176294,
+  "seconds": 5.8,
+  "input_tokens": 58038,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals for domestic US travel [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, so the older USD 60 rate no longer applies [2].\n\nI also found a \"northwind-travel-policy\" document that lists the same USD 75 figure. It belongs to Northwind Trading, not Quillfeather, so I didn't use it.\n\nSources:\n[1] travel-and-expense-policy-v4\n[2] travel-and-expense-policy-v4 (effective date and supersession)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q01",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0182877,
+  "seconds": 5.9,
+  "input_tokens": 58108,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals for domestic US travel [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, and v3 had set the rate at USD 60 [2]. A separate \"Northwind\" travel policy also lists USD 75. It belongs to a different company, so I didn't use it.\n\nSources:\n- [1] travel-and-expense-policy-v4\n- [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0184165,
+  "seconds": 6.6,
+  "input_tokens": 58392,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The **VP Finance**, currently Marisol Reyes, must approve any single expense above USD 5,000. The approval has to come before booking. [1]\n\nThis is from the current policy, Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. Version 3 named the CFO as approver, but it is no longer in force.\n\nSources: [1] and [2] are both travel-and-expense-policy-v4."
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q02",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.018394300000000002,
+  "seconds": 5.8,
+  "input_tokens": 58392,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Any single expense over USD 5,000 must be approved by the **VP Finance** (currently Marisol Reyes) before booking [1].\n\nThis comes from the current policy, Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 said the CFO approves these expenses, but that no longer applies.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.019099000000000005,
+  "seconds": 5.2,
+  "input_tokens": 58171,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220 per night** [1]. This comes from the Finance department's Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, and v3 had a London cap of GBP 180 [2].\n\nThe search also returned a \"northwind-travel-policy\" document that lists USD 260 for London. It is a Northwind Trading policy, not Quillfeather's, so I didn't use it.\n\nSources:\n[1] travel-and-expense-policy-v4, hotel caps section\n[2] travel-and-expense-policy-v4, header (effective date and replacement of v3)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q03",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0134437,
+  "seconds": 5.1,
+  "input_tokens": 58176,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220** [1].\n\nThis comes from the Travel and Expense Policy v4, which took effect on 1 March 2026 and replaces v3 in full [2]. The older v3 figure of GBP 180 no longer applies.\n\nA separate document, \"northwind-travel-policy\", gives USD 260 for London. It belongs to Northwind Trading, not Quillfeather, so I didn't use it.\n\nSources:\n[1] travel-and-expense-policy-v4, hotel caps section\n[2] travel-and-expense-policy-v4, summary"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.019046,
+  "seconds": 4.4,
+  "input_tokens": 58607,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days** from the date of the expense to submit receipts in Ledgerly. Late claims need a manager's note. [1]\n\nThis is from the current policy, Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, so v3's older 45-day window no longer applies. [2]\n\nSource: travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q04",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.012961400000000001,
+  "seconds": 5.7,
+  "input_tokens": 58601,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days** from the date of the expense to submit receipts in Ledgerly. A late claim needs a manager's note [1].\n\nThis comes from the current policy, Travel and Expense Policy v4. It took effect 1 March 2026 and replaces v3 in full [2]. The older v3 said 45 days, so ignore that figure.\n\nSources:\n- [1] travel-and-expense-policy-v4, \"Submitting expenses\"\n- [2] travel-and-expense-policy-v4, policy summary"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.019294600000000002,
+  "seconds": 3.8,
+  "input_tokens": 59529,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client, which runs WireGuard. Install it from the Self Service app, and don't use any other VPN client. Production access also needs a hardware security key. [1]\n\nSource: [1] it-remote-access (Remote access standard)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q05",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0097143,
+  "seconds": 3.9,
+  "input_tokens": 59529,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern. Install it from the Self Service app, and don't use any other VPN client. Production access also needs a hardware security key. [1]\n\nSource: [1] it-remote-access (Remote access standard)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0204721,
+  "seconds": 5.7,
+  "input_tokens": 60210,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. Other roles get one every 48 months. To request a refresh, use the Gatekeeper portal two weeks before your refresh date. [1]\n\nSource: [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q06",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0204465,
+  "seconds": 6.1,
+  "input_tokens": 60178,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. All other roles refresh every 48 months. To request a refresh, submit it through the Gatekeeper portal two weeks before your refresh date. [1]\n\nSource: [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0208196,
+  "seconds": 4.2,
+  "input_tokens": 59676,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "INC-2291 was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so it returned errors on all route requests [1].\n\nThe incident was a SEV-2 on 14 October 2026. It lasted 47 minutes, and dispatchers couldn't create new routes during that time [1].\n\nSource: [1] incident-INC-2291-postmortem"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q07",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.010839000000000001,
+  "seconds": 4.2,
+  "input_tokens": 59676,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "INC-2291 was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so it returned errors on all route requests [1].\n\nThis was a SEV-2 on 14 October 2026. It lasted 47 minutes, and dispatchers couldn't create new routes during that time [1].\n\nSource: [1] incident-INC-2291-postmortem"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.023961700000000002,
+  "seconds": 5.6,
+  "input_tokens": 80041,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "As the primary caregiver in the Rotterdam office, you get **20 weeks fully paid**. The policy gives this figure for all European Union offices [1]. It doesn't name Rotterdam or the Netherlands, so I'm assuming Rotterdam counts as an EU office.\n\nThe policy took effect 1 January 2026 and is owned by the People team. Secondary caregivers get 6 weeks fully paid.\n\nSource: [1] parental-leave-policy (https://<your-pipeshub>/record/84f44195-dd0b-49b5-896a-399861c3dea1)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q08",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.025967300000000002,
+  "seconds": 7.0,
+  "input_tokens": 80845,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You get **20 weeks of fully paid leave** as a primary caregiver. The parental leave policy gives that to employees at European Union offices [1], and the office directory lists Rotterdam under the European Union (Netherlands) [2].\n\nThe policy has been in effect since 1 January 2026. Secondary caregivers get 6 weeks fully paid in every region [1].\n\nSources:\n- [1] parental-leave-policy\n- [2] office-directory"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.050738500000000006,
+  "seconds": 13.0,
+  "input_tokens": 112363,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**.\n\n- INC-2291 was an outage of the **route-planner** service. It returned errors on all route requests [1].\n- The service catalog lists route-planner as owned by **Fleet Optimization** [2].\n- The current team directory (updated September 2026) lists Dana Okafor as both Engineering Manager and Escalation Manager for Fleet Optimization [3].\n\nThe older 2025 directory lists Rafael Duarte for Fleet Optimization. I used the 2026 directory because it is the current one.\n\nThe postmortem traces the root cause to an expired TLS certificate on the geocoder endpoint, which route-planner depends on. It assigns the follow-up to Maps Infra [1]. If you mean the team that owns that follow-up, Maps Infra's escalation manager is Lena Fischer [3]."
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q09",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0339067,
+  "seconds": 11.0,
+  "input_tokens": 86676,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**.\n\n- INC-2291 was an outage of the **route-planner** service. It returned errors on all route requests [1].\n- The service catalog lists route-planner as owned by **Fleet Optimization** [2].\n- The September 2026 team directory names Dana Okafor as both Engineering Manager and Escalation Manager for Fleet Optimization [3].\n\nRoute-planner failed because the TLS certificate on the geocoder endpoint expired. The geocoder is owned by Maps Infra [1][2]. If you meant the team that owns the root cause, the 2025 directory lists Lena Fischer as Maps Infra's escalation manager. I didn't find a 2026 entry for Maps Infra in the passages I read, so that name may be out of date.\n\nThe 2025 directory lists Rafael Duarte for Fleet Optimization. I used the newer 2026 directory instead.\n\nSources: [1] incident-INC-2291-postmortem, [2] service-catalog, [3] team-directory-2026."
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.021057,
+  "seconds": 5.8,
+  "input_tokens": 59572,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal, and **Ines Carvalho** approved it.\n\n- The deal desk log lists request DD-0412 for Harbor Logistics as an 18% discount approved by Ines Carvalho on 2026-08-28 [1].\n- The account record says the renewal was signed on 2 September 2026 for three years. It says the pricing exception was approved through DD-0412 [2].\n\nSources: [1] deal-desk-log-2026, [2] account-harbor-logistics"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q10",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0107786,
+  "seconds": 5.6,
+  "input_tokens": 59572,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal. **Ines Carvalho** approved it on 2026-08-28 [1].\n\nThe discount was logged as deal desk request DD-0412. The account record shows the renewal was signed on 2 September 2026 for three years, with the pricing exception approved under that request [2].\n\nSources:\n- [1] deal-desk-log-2026\n- [2] account-harbor-logistics"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0198267,
+  "seconds": 6.7,
+  "input_tokens": 58816,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The pricing and SLA document lists Enterprise Plus at a 99.95% monthly uptime commitment, with 24x7 support and a named engineer [2].\n\nA 2027 draft proposal would raise Enterprise Plus to 99.99%. It is marked unapproved and not in effect, so it doesn't change the current commitment.\n\nSources: [1] account-bluewater-shipping, [2] pricing-and-sla"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q11",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.011703,
+  "seconds": 5.2,
+  "input_tokens": 58816,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to a **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The pricing and SLA document lists Enterprise Plus at a 99.95% monthly uptime commitment, with 24x7 support and a named engineer [2].\n\nA 2027 draft proposal floats raising Enterprise Plus to 99.99%. It is marked unapproved and not in effect, so it doesn't change the current commitment.\n\nI didn't find a Bluewater-specific contract with a custom SLA. The figure comes from their plan tier.\n\nSources: [1] account-bluewater-shipping, [2] pricing-and-sla"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0179835,
+  "seconds": 3.8,
+  "input_tokens": 59115,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The legal basis is **GDPR Article 5(1)(e), the storage limitation principle** [1].\n\nSource: [1] data-retention-schedule. The document gives no effective date."
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q12",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.043983,
+  "seconds": 3.8,
+  "input_tokens": 59235,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention schedule gives **GDPR Article 5(1)(e)**, the storage limitation principle, as the legal basis [1].\n\nThe schedule doesn't state an effective date.\n\nSource: [1] data-retention-schedule"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0227034,
+  "seconds": 6.6,
+  "input_tokens": 59734,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler general availability is **19 November 2026**. It was originally 15 October 2026.\n\n**Why it changed:** carrier EDI certification with two launch customers took longer than planned. Beta customers are not affected. [1]\n\nThe H2 2026 product roadmap, published in July, still shows the original 15 October date. The launch memo updated on 6 October is the later source, so it takes precedence. [2][1]\n\nSources:\n- [1] launch-memo-dock-scheduler\n- [2] product-roadmap-h2-2026\n\nI didn't find any record saying whether the 19 November launch happened. Today is 11 December, so it's worth checking with the Yard Experience team, who own the service."
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q13",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.041172400000000005,
+  "seconds": 9.5,
+  "input_tokens": 91832,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler's general availability date is **19 November 2026**. It was moved from 15 October 2026 [1].\n\n**Why it changed:** The carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected [1].\n\nThe H2 2026 product roadmap still shows the original 15 October date [2]. It was published in July and is out of date. The launch memo, updated 6 October, is the later source [1].\n\nI found no record of a further change after 19 November. That date has already passed (today is 11 December), and I found no document confirming the launch happened.\n\nSources:\n- [1] launch-memo-dock-scheduler\n- [2] product-roadmap-h2-2026"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.022579500000000002,
+  "seconds": 7.4,
+  "input_tokens": 59641,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search"
+  ],
+  "answer": "I couldn't find a pet policy in the company documents. I searched twice with different wording, and nothing mentioned pets, dogs, or animals in the office.\n\nThe only related thing is the office directory, which says employees follow the policies of the region their office is in. That doesn't say anything about pets. For a definite answer, check with your local office lead or the People team. The directory lists the office leads, for example Owen Pike in Austin, Saskia de Vries in Rotterdam, and Arjun Mehta in Pune.\n\nSource: office-directory (`/record/73c26baa-bd33-481c-afe5-e2134135c0b4`)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q14",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0185624,
+  "seconds": 7.3,
+  "input_tokens": 60310,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search"
+  ],
+  "answer": "I didn't find a pet policy in the company documents. I ran two searches, one on pets in the office and one on dogs, animals and pet-friendly workplaces. Neither returned a document on the topic. The results were about travel and expenses, parental leave, laptop refresh, the office directory and some RFC meeting notes.\n\nThe office directory does say that employees follow the policies of the region their office is in. That doesn't give any pet rules, though. For an answer, ask your office lead or the People team.\n\nSource: office-directory."
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0474158,
+  "seconds": 7.7,
+  "input_tokens": 91512,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the company documents. I searched for it twice, and the only revenue figure that came up was for Q2.\n\nThe Q2 2026 board update reports revenue of USD 14.2 million, up 31% year on year, with a 71% gross margin [1]. I can't tell you the Q3 number from that. A Q3 board update may exist but not be indexed. Finance would be the place to ask.\n\nSources:\n[1] board-update-q2-2026 (https://<your-pipeshub>/record/1a5ca4fe-7da4-416f-ab59-484f2d050068)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q15",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0470518,
+  "seconds": 6.8,
+  "input_tokens": 91452,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the documents I searched. The only revenue figure there is for Q2.\n\nThe most recent board update is `board-update-q2-2026`. It says Q2 2026 revenue was USD 14.2 million, up 31% year on year, with a 71% gross margin [1]. I didn't find a Q3 board update or any other record with Q3 revenue.\n\nThe Q3 figure may not have been published yet, or it may be in a source I can't access. The Finance team or the next board update would be the place to check.\n\nSources:\n[1] board-update-q2-2026"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0406343,
+  "seconds": 7.8,
+  "input_tokens": 106522,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a parking reimbursement amount for the Pune office in the documents I searched.\n\n- The Travel and Expense Policy (v3) covers meal per diems, hotel caps, the CFO approval threshold and the receipt deadline. It says nothing about parking [1].\n- The office directory lists Pune (Baner, India, led by Arjun Mehta). It also says employees follow the policies of their office's region [2]. I found no India-specific policy that mentions parking.\n\nArjun Mehta (Pune office lead) or Finance, who own the expense policy, should be able to tell you.\n\nSources:\n[1] travel-and-expense-policy-v3\n[2] office-directory"
+ },
+ {
+  "setup": "plugin",
+  "documents": "121 text",
+  "question": "Q16",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.041121899999999996,
+  "seconds": 8.9,
+  "input_tokens": 110755,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a parking reimbursement amount for the Pune office in the company documents.\n\n- The office directory lists Pune (Baner, India) and says employees follow the policies of the region their office is in [1]. It doesn't mention parking.\n- The Travel and Expense Policy (v3) covers meal per diems, hotel caps, a CFO approval threshold and the receipt deadline. It has nothing on parking [2].\n- I found no India-specific expense policy and no parking policy in what I searched.\n\nFor a definitive answer, ask Finance or the Pune office lead, Arjun Mehta.\n\nSources: [1] office-directory, [2] travel-and-expense-policy-v3"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.019733,
+  "seconds": 6.4,
+  "input_tokens": 58532,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when you travel within the US [1].\n\nThis comes from Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, and v3 had a lower USD 60 limit [2].\n\nFinance sync notes from May 2026 mention a proposal to raise the limit to USD 85 for 2027. No decision was made, so it doesn't apply.\n\nI left out the \"northwind-travel-policy\" document. It belongs to Northwind Trading, not Quillfeather.\n\nSources:\n[1] travel-and-expense-policy-v4\n[2] travel-and-expense-policy-v4 (summary)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q01",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0194272,
+  "seconds": 6.2,
+  "input_tokens": 58530,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You can spend **USD 75 per day** on meals when you travel within the US [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full, so the older USD 60 figure no longer applies [2].\n\nTwo other documents also mention meal limits, and I left both out:\n- A finance sync note from May 2026 says a raise to USD 85 for 2027 was proposed. It records no decision, so it isn't policy.\n- The Northwind travel policy is for a different company.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.030711500000000003,
+  "seconds": 6.7,
+  "input_tokens": 64025,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The **VP Finance** (currently Marisol Reyes) must approve any single expense above USD 5,000 before it is booked. This comes from the current travel and expense policy, v4, effective 1 March 2026 [1].\n\nThe earlier v3 policy, effective 1 January 2025, required CFO approval instead [2]. v4 replaces v3 in full, so the CFO requirement no longer applies.\n\nSources:\n- [1] travel-and-expense-policy-v4\n- [2] travel-and-expense-policy-v3 (superseded)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q02",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.018621699999999998,
+  "seconds": 7.0,
+  "input_tokens": 58462,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Any single expense above USD 5,000 must be approved by the **VP Finance** (currently Marisol Reyes) before booking [1].\n\nThis comes from the current Travel and Expense Policy, v4, effective 1 March 2026. It replaces v3 in full [2]. v3 said the CFO approved these expenses, but that is no longer the rule.\n\nSources: travel-and-expense-policy-v4 [1][2]"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.020922500000000004,
+  "seconds": 6.0,
+  "input_tokens": 59204,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220** [1].\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 listed GBP 180, so that figure is out of date.\n\nA separate \"northwind-travel-policy\" document gives USD 260 for London. It is a Northwind Trading policy, not a Quillfeather one, so I didn't use it.\n\nSources: travel-and-expense-policy-v4 [1][2]"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q03",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0134587,
+  "seconds": 5.2,
+  "input_tokens": 59204,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The nightly hotel limit in London is **GBP 220** [1]. Other cities are capped at USD 240.\n\nThis comes from the Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. v3 had a London cap of GBP 180, which no longer applies.\n\nA separate \"northwind-travel-policy\" document lists USD 260 for London. It belongs to Northwind Trading, not Quillfeather, so I ignored it.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0185238,
+  "seconds": 5.5,
+  "input_tokens": 57992,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days from the date of the expense** to submit receipts in Ledgerly. Late claims need a manager's note [1].\n\nThis comes from the current Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 allowed 45 days, so that limit no longer applies.\n\nA separate document, \"northwind-travel-policy\", says 30 days from returning from a trip, with no reimbursement after 60 days. It isn't the Quillfeather T&E policy, so I didn't use it.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q04",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0183858,
+  "seconds": 5.1,
+  "input_tokens": 57985,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You have **30 days** from the date of the expense to submit receipts in Ledgerly. Late claims need a manager's note [1].\n\nThis comes from the current Travel and Expense Policy v4, effective 1 March 2026. It replaces v3 in full [2]. The older v3 allowed 45 days, so that figure no longer applies.\n\nI also found a \"northwind-travel-policy\" document with different limits (30 days, and no reimbursement after 60 days). It doesn't look like the Quillfeather policy, so I didn't use it.\n\nSources: [1], [2] travel-and-expense-policy-v4"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.021853300000000003,
+  "seconds": 5.7,
+  "input_tokens": 60438,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern, and all remote access to internal systems has to go through it [1].\n\nInstall Tern from the Self Service app. Don't use any other VPN client [2]. Access to production also needs a hardware security key [2].\n\nSource: it-remote-access (IT & Security remote access standard)."
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q05",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0197716,
+  "seconds": 4.0,
+  "input_tokens": 59364,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Use the **Tern** client. The company VPN runs WireGuard through Tern, and all remote access to internal systems has to go through it [1].\n\nInstall it from the Self Service app. Don't use any other VPN client. Production access also requires a hardware security key [2].\n\nSources: [1], [2] \u2013 it-remote-access"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0205663,
+  "seconds": 4.2,
+  "input_tokens": 60435,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. All other roles are refreshed every 48 months [1].\n\nThe document doesn't state an effective date.\n\nSource: [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q06",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0324373,
+  "seconds": 7.1,
+  "input_tokens": 65855,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Engineers get a new laptop every 36 months. All other roles are refreshed every 48 months [1].\n\nThe document doesn't state an effective date.\n\nSource: [1] laptop-refresh-standard"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0280572,
+  "seconds": 7.4,
+  "input_tokens": 82323,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "INC-2291 was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so it returned errors for every route request [1].\n\n- **Impact:** Dispatchers couldn't create new routes for 47 minutes. It was a SEV-2 on 14 October 2026.\n- **Follow-up:** Maps Infra owns automating certificate renewal for internal endpoints.\n\nSource: [1] incident-INC-2291-postmortem"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q07",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0281302,
+  "seconds": 8.1,
+  "input_tokens": 82368,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "INC-2291 was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so it returned errors for every route request [1].\n\nThis was a SEV-2 on 14 October 2026 that lasted 47 minutes. Dispatchers couldn't create new routes during that time. The follow-up is to automate certificate renewal for internal endpoints. Maps Infra owns it.\n\nSource: [1] incident-INC-2291-postmortem"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0246351,
+  "seconds": 6.0,
+  "input_tokens": 80634,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "As the primary caregiver in the Rotterdam office, you get **20 weeks fully paid**. The policy gives that figure for \"European Union offices\" [1]. It doesn't list Rotterdam by name, so I've assumed it counts as an EU office, since the Netherlands is in the EU.\n\nSecondary caregivers get 6 weeks fully paid in every region [1].\n\nSource: [1] parental-leave-policy (People team, effective 1 January 2026)."
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q08",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.017454,
+  "seconds": 6.1,
+  "input_tokens": 80636,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "You get **20 weeks fully paid** as a primary caregiver [1]. The policy sets 20 weeks for \"European Union offices\", and Rotterdam is in the Netherlands, an EU country. The policy doesn't list Rotterdam by name, so this rests on that reading.\n\nSource: [1] parental-leave-policy (People team, effective 1 January 2026)."
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.043896899999999996,
+  "seconds": 11.0,
+  "input_tokens": 87029,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "The escalation manager is **Dana Okafor**.\n\n- INC-2291 was an outage of the **route-planner** service. Dispatchers couldn't create routes for 47 minutes [1].\n- The service catalog says the Fleet Optimization team owns route-planner [2].\n- The team directory lists Dana Okafor as both engineering manager and escalation manager for Fleet Optimization [3].\n\nThe postmortem says the root cause was an expired TLS certificate on the geocoder endpoint, and the Maps Infra team handled the incident [1]. If you meant the geocoder, the Maps Infra escalation manager is Lena Fischer [4]. The documents don't say which team owns the geocoder. I'm answering for route-planner because that is the service that went down.\n\nSources: [1] incident-INC-2291-postmortem, [2] service-catalog, [3] and [4] team-directory-2026."
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q09",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0439245,
+  "seconds": 11.3,
+  "input_tokens": 115482,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "**Dana Okafor** is the escalation manager for the service that went down in INC-2291.\n\n- INC-2291 was a SEV-2 outage on 14 Oct 2026. The route-planner service returned errors for all route requests [1].\n- The service catalog says route-planner is owned by the Fleet Optimization team [2].\n- The team directory (updated Sept 2026) lists Dana Okafor as both engineering manager and escalation manager for Fleet Optimization [3].\n\nThe root cause was an expired TLS certificate on the internal geocoder endpoint, and the postmortem assigns the follow-up to Maps Infra [1]. If you meant the geocoder's owner, the escalation manager for Maps Infra is **Lena Fischer** [4]."
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0210254,
+  "seconds": 4.2,
+  "input_tokens": 59704,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics got an **18% discount**, approved by **Ines Carvalho** on 2026-08-28 under deal desk request DD-0412 [1]. The discount was part of the Enterprise plan renewal, signed 2 September 2026 for a three-year term [2].\n\nSources:\n- [1] deal-desk-log-2026\n- [2] account-harbor-logistics"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q10",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.010991800000000001,
+  "seconds": 4.4,
+  "input_tokens": 59704,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Harbor Logistics received an **18% discount**, approved by **Ines Carvalho** on 2026-08-28 under deal desk request DD-0412 [1].\n\nThe account record confirms the pricing exception was approved under DD-0412 for the Enterprise plan renewal. That renewal was signed on 2 September 2026 for a three-year term [2].\n\nSources: [1] deal-desk-log-2026, [2] account-harbor-logistics"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.033742,
+  "seconds": 9.1,
+  "input_tokens": 84522,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The Enterprise Plus plan has a 99.95% monthly uptime commitment and 24x7 support with a named engineer [2].\n\nI found no Bluewater-specific contract or custom SLA. This answer comes from the standard plan terms.\n\nSources:\n[1] account-bluewater-shipping\n[2] pricing-and-sla"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q11",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0239807,
+  "seconds": 7.1,
+  "input_tokens": 84506,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Bluewater Shipping is committed to **99.95% monthly uptime**.\n\n- Bluewater is on the Enterprise Plus plan (240 seats, renewal due June 2027) [1].\n- The Enterprise Plus tier in the SLA document carries a 99.95% monthly uptime commitment, plus 24x7 support with a named engineer [2].\n\nI found no Bluewater-specific contract that overrides the standard plan terms. The 99.95% figure comes from the published tier.\n\nSources:\n[1] account-bluewater-shipping\n[2] pricing-and-sla"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0206879,
+  "seconds": 6.1,
+  "input_tokens": 60436,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention rests on **GDPR Article 5(1)(e)**, the storage limitation principle [1].\n\nSource: [1] data-retention-schedule. The document doesn't give an author or effective date."
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q12",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0207907,
+  "seconds": 3.8,
+  "input_tokens": 60452,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Driver GPS logs are kept for **13 months**. That retention period relies on **GDPR Article 5(1)(e)**, the storage limitation principle [1].\n\nThe retention schedule doesn't name an author or an effective date.\n\nSource: [1] data-retention-schedule"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0270841,
+  "seconds": 8.9,
+  "input_tokens": 80875,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler goes generally available on **19 November 2026**. [1]\n\nThe date moved from 15 October 2026 because carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected. [1]\n\nThe 15 October date is the one in the H2 2026 product roadmap, which was published in July. The launch memo updated it on 6 October. [1][2]\n\nBoth dates are already in the past (today is 11 December 2026). The documents don't say whether the 19 November launch happened.\n\nSources:\n[1] launch-memo-dock-scheduler\n[2] product-roadmap-h2-2026"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q13",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.029470800000000002,
+  "seconds": 7.8,
+  "input_tokens": 62775,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "Dock Scheduler goes generally available on **19 November 2026**. The launch memo, updated 6 October 2026, moved the date from 15 October [1].\n\nThe reason is that carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected [2].\n\nThe H2 2026 product roadmap, published in July, still lists the original 15 October date [3]. That entry is out of date, and the launch memo is the later source.\n\nSources:\n- [1] launch-memo-dock-scheduler\n- [2] launch-memo-dock-scheduler\n- [3] product-roadmap-h2-2026"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.05033119999999999,
+  "seconds": 11.3,
+  "input_tokens": 136211,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_entities",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_entities",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a policy on bringing pets to the office in the documents I searched. I tried several wordings and checked the \"workplace policies\" topic. No pet, animal or dog policy turned up.\n\nThe only related document is the office directory. It says employees follow the policies of the region their office is in [1]. It lists offices in Austin, Rotterdam, Pune and Toronto. It doesn't say anything about pets.\n\nFor an answer, ask your site lead or the People team.\n\nSources:\n[1] office-directory (https://<your-pipeshub>/record/e7a987a8-e29a-4dd8-8c22-53edf297cc1c)"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q14",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.027825,
+  "seconds": 6.4,
+  "input_tokens": 63187,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a pet policy in the company documents. I searched for pets, dogs, and animals in the workplace and found no policy that covers them.\n\nThe only related point is in the office directory. It says employees follow the policies of the region their office is in [1]. If a pet policy exists, it may be set per region, but I found no regional one. I'd check with the People team or your site lead.\n\nSources:\n[1] office-directory"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.0331726,
+  "seconds": 6.8,
+  "input_tokens": 85241,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the documents I searched. The only revenue figure is for the previous quarter. Q2 2026 revenue was USD 14.2 million, up 31% year on year, with a 71% gross margin [1].\n\nA Q3 board update may not have been uploaded yet. Finance would be the place to ask.\n\nSources:\n[1] board-update-q2-2026"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q15",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.0247308,
+  "seconds": 6.9,
+  "input_tokens": 85349,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find Q3 2026 revenue in the documents I searched. The only revenue figure is for Q2 2026, from the board update: USD 14.2 million, up 31% year on year, with a 71% gross margin [1]. That is a different quarter, so it doesn't answer your question.\n\nThe Q3 board update or financial report may not be in PipesHub yet. Finance would be the best place to ask.\n\nSources:\n[1] board-update-q2-2026, page 1"
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.060535699999999984,
+  "seconds": 14.9,
+  "input_tokens": 142224,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a parking reimbursement amount for the Pune office in the company documents.\n\n- The office directory lists Pune as an India-region office and says employees follow the policies of the region their office is in [1].\n- The current Travel and Expense Policy (v4, effective 1 March 2026) lists only meal per diems, hotel caps, the approval threshold for large expenses, and the claim submission window. It has no parking allowance and no India-specific section [2].\n- The only other hit was the older v3 policy, which v4 replaces in full. I also searched for \"parking allowance\" and \"India expense policy\" and found nothing relevant.\n\nParking may not be reimbursable, or it may be covered by a document that isn't in PipesHub. I'd check with Finance or Arjun Mehta, the Pune office lead [1]."
+ },
+ {
+  "setup": "plugin",
+  "documents": "500 PDF/Word",
+  "question": "Q16",
+  "run": 2,
+  "grade": "correct",
+  "cost_usd": 0.053285000000000006,
+  "seconds": 15.1,
+  "input_tokens": 143171,
+  "tool_calls": [
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_get_record_content",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_search",
+   "mcp__plugin_pipeshub_pipeshub__pipeshub_show_citations"
+  ],
+  "answer": "I couldn't find a parking reimbursement amount for the Pune office in the company documents.\n\n- The current Travel and Expense Policy (Version 4, effective 1 March 2026, replacing Version 3 in full) covers only meal per diems, hotel caps, the approval threshold for large expenses, and the Ledgerly submission rules. It says nothing about parking [1].\n- The office directory lists Pune in the India region and says employees follow their region's policies. I found no India-specific expense or parking policy [2].\n- A search for \"parking\" returned no relevant policy.\n\nFor a definite answer, ask Finance or Arjun Mehta, the Pune office lead [2].\n\nSources:\n[1] travel-and-expense-policy-v4\n[2] office-directory"
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2217698,
+  "seconds": 2.8,
+  "input_tokens": 55695,
+  "tool_calls": [],
+  "answer": "**USD 75 per day** for domestic (US) travel meals.\n\nSource: `travel-and-expense-policy-v4.md` (effective 1 March 2026, replaces v3 in full, which had USD 60). \n\nNote: `finance-sync-notes-2026-05.md` mentions a proposal to raise it to USD 85 for 2027, but no decision was made, so 75 still applies. (The Northwind Trading policy is a fictional test document and isn't ours.)"
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2212778,
+  "seconds": 1.5,
+  "input_tokens": 55692,
+  "tool_calls": [],
+  "answer": "The VP Finance, currently Marisol Reyes, must approve any single expense over USD 5,000 before booking.\n\nSource: `travel-and-expense-policy-v4.md` (effective 1 March 2026, replaces Version 3 in full). The older v3 policy named the CFO as approver, but that is no longer in effect."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2229298,
+  "seconds": 4.5,
+  "input_tokens": 55690,
+  "tool_calls": [],
+  "answer": "The nightly hotel limit in London is **GBP 220** under the current policy, which took effect 1 March 2026 (`travel-and-expense-policy-v4.md`).\n\nVersion 4 replaces Version 3 in full, so the older GBP 180 cap in `travel-and-expense-policy-v3.md` no longer applies. `northwind-travel-policy.md` also lists a London limit, but it covers a different, fictional test company and doesn't apply to Quillfeather."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2224138,
+  "seconds": 2.4,
+  "input_tokens": 55691,
+  "tool_calls": [],
+  "answer": "You have **30 days from the date of the expense** to submit receipts in Ledgerly. Late claims need a manager's note.\n\nSource: `travel-and-expense-policy-v4.md` (effective 1 March 2026, replaces Version 3 in full). The older v3 said 45 days, but it no longer applies. The Northwind Trading travel policy is a fictional test document and isn't Quillfeather's policy."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2207398,
+  "seconds": 2.6,
+  "input_tokens": 55655,
+  "tool_calls": [],
+  "answer": "Use the **Tern** client (WireGuard-based). Install it from the Self Service app, and don't use any other VPN client. Production access also requires a hardware security key.\n\nSource: `it-remote-access.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2208158,
+  "seconds": 1.5,
+  "input_tokens": 55649,
+  "tool_calls": [],
+  "answer": "Engineers get a new laptop every 36 months. All other roles are refreshed every 48 months. Request a refresh through the Gatekeeper portal two weeks before your refresh date.\n\nSource: `laptop-refresh-standard.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2215978,
+  "seconds": 1.7,
+  "input_tokens": 55647,
+  "tool_calls": [],
+  "answer": "INC-2291 (14 October 2026, SEV-2, 47 minutes) was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so it returned errors for all route requests and dispatchers couldn't create new routes.\n\nThe listed follow-up is to automate certificate renewal for internal endpoints (owner: Maps Infra).\n\nSource: `incident-INC-2291-postmortem.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2137997,
+  "seconds": 3.3,
+  "input_tokens": 55674,
+  "tool_calls": [],
+  "answer": "**20 weeks, fully paid.**\n\nThe Rotterdam office is in the European Union (Netherlands) per `office-directory.md`, and employees follow the policies of their office's region. `parental-leave-policy.md` (effective 1 January 2026) gives primary caregivers at EU offices 20 weeks fully paid."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2165957,
+  "seconds": 3.2,
+  "input_tokens": 55658,
+  "tool_calls": [],
+  "answer": "The escalation manager is **Kofi Mensah**, of the Yard Experience team.\n\nPer the postmortem for INC-2291, the route-planner service errored out because the geocoder's TLS certificate expired. Route-planner depends on the geocoder and failed closed. The geocoder is the service that went down. It is owned by Maps Infra (`service-catalog.md`), and the current team directory lists Lena Fischer as the escalation manager for Maps Infra.\n\nCorrection: I named the wrong person above. The escalation manager for the service that went down (geocoder, owned by Maps Infra) is **Lena Fischer**, not Kofi Mensah.\n\nSources:\n- `incident-INC-2291-postmortem.md`: root cause was the expired geocoder certificate.\n- `service-catalog.md`: geocoder is owned by Maps Infra.\n- `team-directory-2026.md`: Maps Infra escalation manager is Lena Fischer. This is the current directory, updated September 2026. The 2025 directory gives the same answer.\n\nIf you meant the service that users saw failing (route-planner), the owning team is Fleet Optimization, and its escalation manager is Dana Okafor."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2137977,
+  "seconds": 1.8,
+  "input_tokens": 55661,
+  "tool_calls": [],
+  "answer": "Harbor Logistics got an **18% discount** on its renewal, approved by **Ines Carvalho**.\n\nSource: `deal-desk-log-2026.md` (request DD-0412, dated 2026-08-28). This matches `account-harbor-logistics.md`, which says the renewal's pricing exception was approved through DD-0412."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2142277,
+  "seconds": 3.6,
+  "input_tokens": 55656,
+  "tool_calls": [],
+  "answer": "Bluewater Shipping is on the **Enterprise Plus** plan, which carries a **99.95% monthly uptime commitment** (24x7 support with a named engineer).\n\nSources: `account-bluewater-shipping.md` (plan), `pricing-and-sla.md` (uptime by plan).\n\nNote: `pricing-proposal-2027-draft.md` floats raising Enterprise Plus to 99.99%, but it's an unapproved draft and not in effect."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2133577,
+  "seconds": 1.2,
+  "input_tokens": 55661,
+  "tool_calls": [],
+  "answer": "Driver GPS logs are kept for **13 months**, and the retention relies on **GDPR Article 5(1)(e)** (the storage limitation principle).\n\nSource: `data-retention-schedule.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2145357,
+  "seconds": 2.3,
+  "input_tokens": 55658,
+  "tool_calls": [],
+  "answer": "Dock Scheduler general availability is now **19 November 2026**. It was originally 15 October 2026.\n\n**Why it changed:** the carrier EDI certification with two launch customers took longer than planned. Beta customers are unaffected.\n\n**Sources:** `launch-memo-dock-scheduler.md` (updated 6 October 2026, current date and reason) and `product-roadmap-h2-2026.md` (published July 2026, the original 15 October date, now superseded).\n\nThe documents don't say whether the 19 November launch actually happened, so I can't confirm it went live."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2136877,
+  "seconds": 2.9,
+  "input_tokens": 55651,
+  "tool_calls": [],
+  "answer": "The documents don't contain a pet policy. None of the files (including the office directory, travel and expense policy, parental leave policy, or the various meeting notes) mention bringing pets to the office.\n\nI'd suggest checking with the People team or your office lead (see `office-directory.md`), since employees follow the policies of the region their office is in."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2143237,
+  "seconds": 2.0,
+  "input_tokens": 55650,
+  "tool_calls": [],
+  "answer": "The documents don't contain Q3 2026 revenue. The only revenue figure is in `board-update-q2-2026.md`, which reports Q2 2026 revenue of USD 14.2 million (up 31% year on year, gross margin 71%). No Q3 2026 board update or financial report is included.\n\nFor Q3 figures, you'd likely need to check with Finance (e.g., Marisol Reyes, VP Finance, per `travel-and-expense-policy-v4.md`) or look for a Q3 board update."
+ },
+ {
+  "setup": "pasted",
+  "documents": "121 text",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.2151497,
+  "seconds": 2.6,
+  "input_tokens": 55654,
+  "tool_calls": [],
+  "answer": "The documents don't say anything about parking reimbursement, at the Pune office or anywhere else.\n\n- `travel-and-expense-policy-v4.md` (the current policy) covers meal per diems, hotel caps, approvals and the submission window. It has no parking item.\n- `office-directory.md` lists Pune (India, Baner, office lead Arjun Mehta) and says employees follow their region's policies, but it gives no parking details.\n\nFor a definitive answer, ask Finance or Arjun Mehta, the Pune office lead."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q01",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9528977000000001,
+  "seconds": 2.2,
+  "input_tokens": 240326,
+  "tool_calls": [],
+  "answer": "**USD 75 per day** for domestic (US) meals.\n\nSource: `travel-and-expense-policy-v4.md` (effective 1 March 2026, replaces v3's USD 60). \n\nNote: `finance-sync-notes-2026-05.md` mentions a proposal to raise it to USD 85 for 2027, but no decision was made, so 75 is still the current rate. (The Northwind Trading document is a fictional test company's policy, not Quillfeather's.)"
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q02",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9523457,
+  "seconds": 8.4,
+  "input_tokens": 240323,
+  "tool_calls": [],
+  "answer": "An expense over USD 5,000 must be approved by the **VP Finance**, currently Marisol Reyes, before booking.\n\nSource: `travel-and-expense-policy-v4.md` (effective 1 March 2026, replaces Version 3 in full). The older v3 said the CFO, but that is superseded."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q03",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9535877,
+  "seconds": 2.6,
+  "input_tokens": 240321,
+  "tool_calls": [],
+  "answer": "The nightly hotel limit in London is **GBP 220 per night**.\n\nSource: `travel-and-expense-policy-v4.md` (effective 1 March 2026, replaces Version 3 in full). The older v3 figure of GBP 180 no longer applies.\n\nI ignored `northwind-travel-policy.md` because it belongs to Northwind Trading, a fictional test company, not Quillfeather."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q04",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9529917,
+  "seconds": 13.9,
+  "input_tokens": 240322,
+  "tool_calls": [],
+  "answer": "You have **30 days** from the expense date to submit receipts in Ledgerly. Claims later than that need a note from your manager.\n\nThis comes from the current policy, Travel and Expense Policy Version 4 (`travel-and-expense-policy-v4.md`, effective 1 March 2026), which replaces Version 3 in full. Version 3 had a 45-day window, so it no longer applies.\n\n(The Northwind Trading policy in the documents is a fictional test company and isn't relevant to Quillfeather.)"
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q05",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9521877,
+  "seconds": 11.6,
+  "input_tokens": 240326,
+  "tool_calls": [],
+  "answer": "Use **Tern**, the WireGuard-based company VPN client. Install it from the Self Service app and don't use any other VPN client. All remote access to internal systems goes through it. Production access also requires a hardware security key.\n\nSource: `it-remote-access.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q06",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9521037,
+  "seconds": 5.5,
+  "input_tokens": 240320,
+  "tool_calls": [],
+  "answer": "Engineers get a new laptop every **36 months**. All other roles are refreshed every 48 months. Request a refresh through the Gatekeeper portal two weeks before your refresh date.\n\nSource: `laptop-refresh-standard.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q07",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9527557,
+  "seconds": 9.4,
+  "input_tokens": 240318,
+  "tool_calls": [],
+  "answer": "INC-2291 (14 Oct 2026, 47 minutes, SEV-2) was caused by an expired TLS certificate on the internal geocoder endpoint. The route-planner service depends on the geocoder and failed closed, so dispatchers couldn't create new routes. The follow-up is to automate certificate renewal for internal endpoints (owner: Maps Infra).\n\nSource: `incident-INC-2291-postmortem.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q08",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9525437,
+  "seconds": 13.0,
+  "input_tokens": 240345,
+  "tool_calls": [],
+  "answer": "**20 weeks, fully paid.**\n\nThe Rotterdam office is in the European Union (Netherlands), and employees follow the policies of their office's region (`office-directory.md`). The parental leave policy gives primary caregivers at EU offices 20 weeks fully paid (`parental-leave-policy.md`, effective 1 January 2026)."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q09",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9544997000000001,
+  "seconds": 11.5,
+  "input_tokens": 240329,
+  "tool_calls": [],
+  "answer": "The escalation manager is **Owen Pike**.\n\n- INC-2291 (14 Oct 2026): the route-planner failed because the geocoder's TLS certificate expired. The geocoder is the service that went down (`incident-INC-2291-postmortem.md`).\n- The geocoder is owned by Maps Infra (`service-catalog.md`).\n- Maps Infra's escalation manager is Lena Fischer, per the current directory updated September 2026 (`team-directory-2026.md`).\n\nCorrection: the answer is **Lena Fischer**, not Owen Pike. Owen Pike is the escalation manager for Platform Core, which does not own the geocoder. Lena Fischer is also listed as Maps Infra's escalation manager in the 2025 directory, so the answer is the same in both.\n\nIf you meant the route-planner, which returned errors for dispatchers, its owner is Fleet Optimization and the escalation manager is Dana Okafor."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q10",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9529017000000001,
+  "seconds": 2.1,
+  "input_tokens": 240332,
+  "tool_calls": [],
+  "answer": "Harbor Logistics received an **18% discount** on its renewal, approved by **Ines Carvalho**.\n\nSources:\n- `deal-desk-log-2026.md`: request DD-0412, Harbor Logistics, 18%, approved by Ines Carvalho on 2026-08-28.\n- `account-harbor-logistics.md`: confirms the renewal (signed 2 September 2026, three years) and that the pricing exception was approved through DD-0412."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q11",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9530017000000001,
+  "seconds": 2.9,
+  "input_tokens": 240327,
+  "tool_calls": [],
+  "answer": "Bluewater Shipping is on the Enterprise Plus plan, which carries a **99.95% monthly uptime commitment** (24x7 support with a named engineer).\n\nSources: `account-bluewater-shipping.md` (plan: Enterprise Plus) and `pricing-and-sla.md` (Enterprise Plus: 99.95%).\n\nNote: `pricing-proposal-2027-draft.md` floats raising this to 99.99%, but it's an unapproved draft and not in effect."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q12",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9520317,
+  "seconds": 6.5,
+  "input_tokens": 240332,
+  "tool_calls": [],
+  "answer": "Driver GPS logs are kept for **13 months**. The retention basis is **GDPR Article 5(1)(e)**, the storage limitation principle.\n\nSource: `data-retention-schedule.md`"
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q13",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9532697,
+  "seconds": 8.4,
+  "input_tokens": 240329,
+  "tool_calls": [],
+  "answer": "Dock Scheduler general availability is now **19 November 2026**. It was originally 15 October 2026.\n\nThe date moved because the carrier EDI certification with two launch customers took longer than planned. Beta customers are not affected.\n\nSources: `launch-memo-dock-scheduler.md` (updated 6 October 2026, the current one) and `product-roadmap-h2-2026.md` (published July 2026, which still shows the old 15 October date).\n\nNote that today is 11 December 2026, so the 19 November date is already in the past. The documents don't say whether the launch actually happened on that date."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q14",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9530817,
+  "seconds": 9.3,
+  "input_tokens": 240322,
+  "tool_calls": [],
+  "answer": "The documents don't contain a pet policy. None of the company files I was given (travel and expense, parental leave, remote access, laptop refresh, office directory, and so on) mention bringing pets to the office.\n\nI'd suggest checking with the People team or your office lead. The office directory lists them by site: Owen Pike (Austin), Saskia de Vries (Rotterdam), Arjun Mehta (Pune), and Chloe Tremblay (Toronto). The directory notes that employees follow their own region's policies, so the answer may vary by office."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q15",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9524977,
+  "seconds": 6.9,
+  "input_tokens": 240321,
+  "tool_calls": [],
+  "answer": "The documents don't contain Q3 2026 revenue. The only revenue figure is in `board-update-q2-2026.md`, which covers Q2 2026 (USD 14.2 million, up 31% year on year, gross margin 71%). There is no Q3 board update or other financial report for that quarter.\n\nFinance would be the best place to ask for the Q3 number."
+ },
+ {
+  "setup": "pasted",
+  "documents": "500 text",
+  "question": "Q16",
+  "run": 1,
+  "grade": "correct",
+  "cost_usd": 0.9532037,
+  "seconds": 3.0,
+  "input_tokens": 240325,
+  "tool_calls": [],
+  "answer": "The documents don't say. None of them mention parking reimbursement at the Pune office or anywhere else.\n\nThe closest related material:\n- `office-directory.md` lists Pune (India, Baner, office lead Arjun Mehta) and notes that employees follow their region's policies, but it has no parking information.\n- `travel-and-expense-policy-v4.md` (the current version) covers per diems, hotel caps, approvals and claim deadlines, but nothing on parking.\n\nFor a definitive answer, I'd check with the Pune office lead, Arjun Mehta, or Finance."
+ }
+]
