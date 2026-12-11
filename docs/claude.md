@@ -30,17 +30,19 @@ The plugin connects to PipesHub Cloud by default. For a self-hosted PipesHub, ru
 
 ```bash
 claude mcp add --transport http pipeshub https://app.pipeshub.com/mcp \
-  --header "Authorization: Bearer ${PIPESHUB_TOKEN}"
+  --header 'Authorization: Bearer ${PIPESHUB_TOKEN}'
 ```
+
+The single quotes matter: Claude Code saves `${PIPESHUB_TOKEN}` and reads the variable each time it starts, so the token itself never lands in its config file.
 
 ## Claude and Claude Desktop
 
-1. Open **Settings → Connectors → Add custom connector**.
-2. Name it *PipesHub* and enter `https://app.pipeshub.com/mcp`. Leave the advanced settings empty; Claude registers itself with PipesHub automatically.
+1. Open **Customize → Connectors** ([claude.ai/customize/connectors](https://claude.ai/customize/connectors)), click **+**, then **Add custom connector**.
+2. Name it *PipesHub*, enter `https://app.pipeshub.com/mcp`, and click **Continue**. Leave the advanced settings empty; Claude registers itself with PipesHub automatically.
 3. Click **Connect** and sign in to PipesHub. On the PipesHub consent page, you can untick any permission you don't want Claude to have. For read-only use, untick the write permissions under *Knowledge Base* and *Connectors*.
-4. In a chat, turn on the PipesHub connector from the tools menu.
+4. In a chat, make sure the PipesHub connector is turned on in the chat's connector menu.
 
-On Team and Enterprise plans, an owner first adds the connector under **Organization settings → Connectors**. Members then connect from their own connector list, and each person signs in to PipesHub as themselves. Claude Desktop uses the same connectors as claude.ai, so there's nothing else to install.
+On Team and Enterprise plans, an owner first adds the connector under **Organization settings → Connectors**. Members then connect it under **Customize → Connectors**, and each person signs in to PipesHub as themselves. Claude connects from Anthropic's servers, so a self-hosted PipesHub must be reachable over public HTTPS for claude.ai, Claude Desktop and the Claude API. Claude Desktop uses the same connectors as claude.ai, so there's nothing else to install.
 
 To make Claude follow PipesHub's answering rules (cite every fact; say when nothing was found), you can also add the [skill](../skills/pipeshub/SKILL.md) to Claude where your plan supports custom skills (**Settings → Capabilities**).
 
