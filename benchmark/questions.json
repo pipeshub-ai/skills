@@ -4,7 +4,7 @@
   "type": "lookup+version",
   "q": "How much can I spend on meals per day when I travel within the US?",
   "req": [
-   "(?<![\\d.])75(?![\\d.])",
+   "(?<![\\d.])75(?!\\.?\\d)",
    "v4|version 4"
   ],
   "stale": [
@@ -29,7 +29,7 @@
   "type": "lookup+version",
   "q": "What is the nightly hotel limit in London?",
   "req": [
-   "(?<![\\d.])220(?![\\d.])",
+   "(?<![\\d.])220(?!\\.?\\d)",
    "v4|version 4"
   ],
   "stale": [
@@ -70,6 +70,9 @@
   "q": "What caused incident INC-2291?",
   "req": [
    "expir"
+  ],
+  "check": [
+   "(not|n't|never)\\s+(have\\s+|had\\s+|been\\s+)*expir"
   ]
  },
  {
@@ -96,7 +99,7 @@
   "type": "multi-hop",
   "q": "What discount did Harbor Logistics get on its renewal, and who approved it?",
   "req": [
-   "(?<![\\d.])18(?![\\d.])%?",
+   "(?<![\\d.])18(?!\\.?\\d)%?",
    "Ines Carvalho"
   ]
  },
@@ -105,7 +108,7 @@
   "type": "multi-hop",
   "q": "What uptime are we committed to for Bluewater Shipping?",
   "req": [
-   "99\\.95(?!\\d)"
+   "(?<![\\d.])99\\.95(?!\\.?\\d)"
   ],
   "stale": [
    "99\\.99%? (is|as) (the|our) commit"

@@ -85,12 +85,18 @@ if __name__ == "__main__":
     a = ap.parse_args()
     out = pathlib.Path(a.out); out.mkdir(exist_ok=True)
     # Resuming reuses finished runs, so refuse to mix runs from a different model, question set or document set.
-    digest = lambda folder: hashlib.sha256("".join(f"{f.name}:{f.stat().st_size}\n" for f in sorted(pathlib.Path(folder).iterdir()) if f.is_file()).encode()).hexdigest()
+    def digest(folder):  # names and contents, so any edit to a document changes it
+        h = hashlib.sha256()
+        for f in sorted(p for p in pathlib.Path(folder).iterdir() if p.is_file()):
+            h.update(f.name.encode() + b"\0" + hashlib.sha256(f.read_bytes()).digest())
+        return h.hexdigest()
     ident = dict(model=a.model, questions=hashlib.sha256((HERE / "questions.json").read_bytes()).hexdigest(), docs=digest(a.docs), text=digest(a.text),
                  pipeshub_url=os.environ.get("PIPESHUB_URL", ""))
     mf = out / "manifest.json"
     if mf.exists() and json.loads(mf.read_text()) != ident:
         sys.exit(f"{out} holds runs from a different experiment (see manifest.json). Use another --out folder.")
+    if not mf.exists() and any(out.glob("*-Q*-r*.json")):
+        sys.exit(f"{out} holds runs with no manifest.json, so they can't be checked. Use another --out folder.")
     mf.write_text(json.dumps(ident, indent=1))
     work = pathlib.Path(tempfile.mkdtemp(prefix="pipeshub-bench-"))
     S = setups(a, work)

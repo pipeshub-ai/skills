@@ -4,8 +4,8 @@
   python3 grade.py --archive results-2026-12-11/runs.json   # re-grade the published runs, no new runs needed
   python3 grade.py -v                               # also print every answer not graded "correct"
 
-Answers that mention an outdated value next to the current one, and "not found" answers that also assert
-something, are graded "check": read them and record the verdict in overrides.json ("<setup>-<docs>-<Q>-r<run>": grade).
+Answers that mention an outdated value next to the current one (or match a question's "check" patterns), and every
+"not found" answer, are graded "check": read them and record the verdict in overrides.json ("<setup>-<docs>-<Q>-r<run>": grade).
 """
 import argparse, collections, glob, json, pathlib, re, statistics as st
 
@@ -21,11 +21,10 @@ def grade(r):
     if r["error"] or not a:
         return "error"
     if q.get("notfound"):
-        if has(q.get("forbid", []), a) or not NF.search(a):
-            return "wrong"
-        return "check" if has(q.get("check", []), a) else "correct"
+        # A refusal phrase can sit next to a made-up claim, so every not-found answer is read by hand.
+        return "wrong" if has(q.get("forbid", []), a) or not NF.search(a) else "check"
     ok = all(re.search(p, a, re.I) for p in q["req"])
-    if ok and has(q.get("stale", []), a):
+    if ok and has(q.get("stale", []) + q.get("check", []), a):
         return "check"
     return "correct" if ok else ("stale" if has(q.get("stale", []), a) else "wrong")
 

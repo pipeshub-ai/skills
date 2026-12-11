@@ -42,7 +42,7 @@ Costs are the API-equivalent figures Claude Code reports. They don't include Pip
   - 3 simple look-ups;
   - 6 questions that need two or three documents;
   - 3 questions whose answers are not in the documents.
-- **Grading.** [`grade.py`](grade.py) checks each answer for the required facts, including that policy answers cite the current version, and flags answers that also mention an outdated value. We read every flagged answer by hand; our verdicts are in [`overrides.json`](overrides.json). All flagged answers named the current value and explained that the old one was superseded, except the one folder-search run noted above.
+- **Grading.** [`grade.py`](grade.py) checks each answer for the required facts, including that policy answers cite the current version, and flags answers that also mention an outdated value. We read every flagged answer, and every "not found" answer, by hand; our verdicts are in [`overrides.json`](overrides.json). All flagged answers named the current value and explained that the old one was superseded, except the one folder-search run noted above.
 
 ## Run it yourself
 
