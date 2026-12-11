@@ -11,7 +11,7 @@ Usage (Claude Code must be signed in):
   export PIPESHUB_URL=https://app.pipeshub.com PIPESHUB_TOKEN=...   # read-only token for the account that owns the documents
   python3 run.py --docs ./office --text ./corpus --setups alone,files,pipeshub,plugin,pasted --reps 2
 """
-import argparse, json, os, pathlib, shutil, subprocess, tempfile, concurrent.futures as cf
+import argparse, hashlib, json, os, pathlib, shutil, subprocess, sys, tempfile, concurrent.futures as cf
 
 HERE = pathlib.Path(__file__).resolve().parent
 BASE = ("You are the internal assistant for Quillfeather Logistics. Answer the employee's question from the company's documents, "
@@ -46,11 +46,15 @@ def run(name, s, q, rep, model, out):
     f = out / f"{name}-{q['id']}-r{rep}.json"
     if f.exists():
         return
-    cmd = (["claude", "-p", q["q"], "--model", model, "--setting-sources", "project"] + ([] if s.get("nostrict") else ["--strict-mcp-config"])
+    # No setting sources: hooks or settings inside the documents folder must not run.
+    cmd = (["claude", "-p", q["q"], "--model", model, "--setting-sources", ""] + ([] if s.get("nostrict") else ["--strict-mcp-config"])
            + ["--no-session-persistence", "--output-format", "stream-json", "--verbose", "--append-system-prompt", s.get("base", BASE) + s.get("extra", "")] + s["args"])
     env = dict(os.environ, ENABLE_CLAUDEAI_MCP_SERVERS="false")  # keep your claude.ai connectors out of the run
     stdin = {"input": s["stdin"].read_text()} if s.get("stdin") else {"stdin": subprocess.DEVNULL}
-    p = subprocess.run(cmd, cwd=s["cwd"], env=env, capture_output=True, text=True, timeout=900, **stdin)
+    try:
+        p = subprocess.run(cmd, cwd=s["cwd"], env=env, capture_output=True, text=True, timeout=900, **stdin)
+    except (subprocess.SubprocessError, OSError) as e:  # a timeout or launch failure is a failed run, not a crash
+        p = subprocess.CompletedProcess(cmd, -1, "", f"{type(e).__name__}: {e}")
     tools, final = [], {}
     for line in p.stdout.splitlines():
         try:
@@ -65,7 +69,8 @@ def run(name, s, q, rep, model, out):
     f.write_text(json.dumps(dict(arm=name, id=q["id"], rep=rep, model=model, answer=final.get("result", ""), cost=final.get("total_cost_usd"),
                                  ms=final.get("duration_ms"), turns=final.get("num_turns"), tools=tools,
                                  tokens_in=u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0) + u.get("cache_read_input_tokens", 0),
-                                 tokens_out=u.get("output_tokens", 0), error=bool(final.get("is_error")) or p.returncode != 0), indent=1))
+                                 tokens_out=u.get("output_tokens", 0), error=bool(final.get("is_error")) or p.returncode != 0,
+                                 stderr=(p.stderr or "")[-2000:]), indent=1))
 
 
 if __name__ == "__main__":
@@ -79,6 +84,14 @@ if __name__ == "__main__":
     ap.add_argument("--out", default=str(HERE / "results"))
     a = ap.parse_args()
     out = pathlib.Path(a.out); out.mkdir(exist_ok=True)
+    # Resuming reuses finished runs, so refuse to mix runs from a different model, question set or document set.
+    digest = lambda folder: hashlib.sha256("".join(f"{f.name}:{f.stat().st_size}\n" for f in sorted(pathlib.Path(folder).iterdir()) if f.is_file()).encode()).hexdigest()
+    ident = dict(model=a.model, questions=hashlib.sha256((HERE / "questions.json").read_bytes()).hexdigest(), docs=digest(a.docs), text=digest(a.text),
+                 pipeshub_url=os.environ.get("PIPESHUB_URL", ""))
+    mf = out / "manifest.json"
+    if mf.exists() and json.loads(mf.read_text()) != ident:
+        sys.exit(f"{out} holds runs from a different experiment (see manifest.json). Use another --out folder.")
+    mf.write_text(json.dumps(ident, indent=1))
     work = pathlib.Path(tempfile.mkdtemp(prefix="pipeshub-bench-"))
     S = setups(a, work)
     qs = [q for q in json.load(open(HERE / "questions.json")) if not a.only or q["id"] in a.only.split(",")]

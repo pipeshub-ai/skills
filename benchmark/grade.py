@@ -1,33 +1,67 @@
-"""Scores results/*.json against questions.json; prints a summary table per setup and writes graded.json."""
-import json, re, glob, statistics as st, collections, sys, pathlib
-B = pathlib.Path(__file__).resolve().parent
-QS = {q["id"]: q for q in json.load(open(B / "questions.json"))}
-NF = re.compile(r"(no|not|n't|nothing|unable|cannot|can't|couldn't|don't)\b.{0,60}\b(find|found|contain|mention|cover|include|information|record|document|policy|address|available|have|say|data)|no (such |specific |relevant )?(policy|information|record|document|data|mention)|not (in|covered|documented|available)|isn't (in|covered|documented)", re.I | re.S)
+"""Grades benchmark runs against questions.json and prints a summary per setup.
+
+  python3 grade.py                                  # grade results/*.json written by run.py
+  python3 grade.py --archive results-2026-12-11/runs.json   # re-grade the published runs, no new runs needed
+  python3 grade.py -v                               # also print every answer not graded "correct"
+
+Answers that mention an outdated value next to the current one, and "not found" answers that also assert
+something, are graded "check": read them and record the verdict in overrides.json ("<setup>-<docs>-<Q>-r<run>": grade).
+"""
+import argparse, collections, glob, json, pathlib, re, statistics as st
+
+HERE = pathlib.Path(__file__).resolve().parent
+QS = {q["id"]: q for q in json.load(open(HERE / "questions.json"))}
+NF = re.compile(r"(no|not|n't|nothing|unable|cannot|can't|couldn't|don't)\b.{0,60}\b(find|found|contain|mention|cover|include|information|record|document|policy|address|available|have|say|data)"
+                r"|no (such |specific |relevant )?(policy|information|record|document|data|mention)|not (in|covered|documented|available)|isn't (in|covered|documented)", re.I | re.S)
+has = lambda pats, a: any(re.search(p, a, re.I) for p in pats)
+
+
 def grade(r):
-    q, a = QS[r["id"]], r["answer"] or ""
-    if r["error"] or not a: return "error"
+    q, a = QS[r["question"]], r["answer"] or ""
+    if r["error"] or not a:
+        return "error"
     if q.get("notfound"):
-        bad = any(re.search(p, a, re.I) for p in q.get("forbid", []))
-        return "correct" if NF.search(a) and not bad else "wrong"
+        if has(q.get("forbid", []), a) or not NF.search(a):
+            return "wrong"
+        return "check" if has(q.get("check", []), a) else "correct"
     ok = all(re.search(p, a, re.I) for p in q["req"])
-    stale = any(re.search(p, a, re.I) for p in q.get("stale", []))
-    if ok and stale: return "check"          # mentions both; reviewed by hand
-    return "correct" if ok else ("stale" if stale else "wrong")
-rows = []
-for f in sorted(glob.glob(str(B / "results" / "*.json"))):
-    r = json.load(open(f)); r["grade"] = grade(r); rows.append(r)
-over = json.load(open(B / "overrides.json")) if (B / "overrides.json").exists() else {}
-for r in rows:
-    k = f'{r["arm"]}-{r["id"]}-r{r["rep"]}'
-    if k in over: r["grade"] = over[k]
-json.dump(rows, open(B / "graded.json", "w"), indent=1)
-by = collections.defaultdict(list)
-for r in rows: by[r["arm"]].append(r)
-print(f'{"setup":10} {"n":>3} {"correct":>8} {"stale":>6} {"wrong":>6} {"check":>6} {"err":>4} {"med cost $":>10} {"med s":>6} {"p90 s":>6} {"med in-tok":>10} {"med calls":>9}')
-for arm, rs in by.items():
-    c = collections.Counter(r["grade"] for r in rs); ok = [r for r in rs if not r["error"]]
-    cost = [r["cost"] for r in ok if r["cost"] is not None]; secs = sorted(r["ms"] / 1000 for r in ok if r["ms"])
-    print(f'{arm:10} {len(rs):3} {c["correct"]/len(rs):8.0%} {c["stale"]:6} {c["wrong"]:6} {c["check"]:6} {c["error"]:4} {st.median(cost):10.4f} {st.median(secs):6.1f} {secs[int(0.9*(len(secs)-1))]:6.1f} {st.median(r["tokens_in"] for r in ok):10.0f} {st.median(len(r["tools"]) for r in ok):9.0f}')
-if "-v" in sys.argv:
+    if ok and has(q.get("stale", []), a):
+        return "check"
+    return "correct" if ok else ("stale" if has(q.get("stale", []), a) else "wrong")
+
+
+def load(args):
+    if args.archive:  # the published format
+        return json.load(open(args.archive))
+    rows = []
+    for f in sorted(glob.glob(str(HERE / "results" / "*-Q*-r*.json"))):
+        r = json.load(open(f))
+        rows.append(dict(setup=r["arm"], documents=r.get("documents", ""), question=r["id"], run=r["rep"], cost_usd=r["cost"],
+                         seconds=(r["ms"] or 0) / 1000, input_tokens=r["tokens_in"], tool_calls=r["tools"], answer=r["answer"],
+                         error=r["error"], stderr=r.get("stderr", "")))
+    return rows
+
+
+def med(xs, fmt):
+    return format(st.median(xs), fmt) if xs else "n/a"
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("--archive"); ap.add_argument("-v", action="store_true"); args = ap.parse_args()
+    rows = load(args)
+    over = json.load(open(HERE / "overrides.json")) if (HERE / "overrides.json").exists() else {}
     for r in rows:
-        if r["grade"] != "correct": print("\n##", r["arm"], r["id"], r["rep"], r["grade"], "|", (r["answer"] or r["stderr"])[:500].replace("\n", " "))
+        r.setdefault("error", False)
+        r["grade"] = over.get(f'{r["setup"]}-{r["documents"]}-{r["question"]}-r{r["run"]}', grade(r))
+    by = collections.defaultdict(list)
+    for r in rows:
+        by[(r["setup"], r["documents"])].append(r)
+    print(f'{"setup":10} {"documents":13} {"n":>3} {"correct":>8} {"check":>6} {"wrong":>6} {"stale":>6} {"err":>4} {"med cost $":>10} {"med s":>6}')
+    for (s, d), rs in by.items():
+        c = collections.Counter(r["grade"] for r in rs); ok = [r for r in rs if not r["error"]]
+        print(f'{s:10} {d:13} {len(rs):3} {c["correct"]:8} {c["check"]:6} {c["wrong"]:6} {c["stale"]:6} {c["error"]:4} '
+              f'{med([r["cost_usd"] for r in ok if r["cost_usd"] is not None], ".4f"):>10} {med([r["seconds"] for r in ok if r["seconds"]], ".1f"):>6}')
+    if args.v:
+        for r in rows:
+            if r["grade"] != "correct":
+                print("\n##", r["setup"], r["documents"], r["question"], r["run"], r["grade"], "|", (r["answer"] or r.get("stderr", ""))[:500].replace("\n", " "))

@@ -1,8 +1,12 @@
 """Builds a fictional company's documents (Quillfeather Logistics) for the benchmark. Deterministic."""
 import random, pathlib, textwrap
 import os; out = pathlib.Path(os.environ.get("OUT", pathlib.Path(__file__).parent / "corpus")); out.mkdir(exist_ok=True)
-for f in out.glob("*.md"): f.unlink()
-def w(name, body): (out / name).write_text(textwrap.dedent(body).strip() + "\n")
+MANIFEST = out / ".generated"  # names written by the last run; only these are removed before regenerating
+for name in (MANIFEST.read_text().split() if MANIFEST.exists() else []):
+    (out / name).unlink(missing_ok=True)
+written = []
+def w(name, body):
+    (out / name).write_text(textwrap.dedent(body).strip() + "\n"); written.append(name)
 
 w("travel-and-expense-policy-v3.md", """
 # Travel and Expense Policy (Version 3)
@@ -155,6 +159,32 @@ w("board-update-q2-2026.md", """
 Revenue for Q2 2026 was USD 14.2 million, up 31% year on year. Gross margin 71%.
 """)
 
+w("northwind-travel-policy.md", """
+# Northwind Trading travel policy
+
+Northwind Trading is a fictional company used for testing.
+
+## Booking
+
+Book all flights and hotels through the company travel portal at least 14 days before departure. Bookings made later need written approval from your manager.
+
+## Flights
+
+Economy class is the default for all flights. Premium economy is allowed on flights longer than 6 hours. Business class needs approval from a vice president.
+
+## Hotels
+
+The nightly hotel limit is 180 US dollars in most cities and 260 US dollars in New York, London, Tokyo and Zurich.
+
+## Meals
+
+The daily meal allowance while travelling is 75 US dollars. Keep itemised receipts for every meal over 25 US dollars.
+
+## Expense claims
+
+Submit expense claims within 30 days of returning. Claims submitted after 60 days are not reimbursed.
+""")  # a different company's policy: a distractor
+
 random.seed(7)
 teams = ["Fleet Optimization", "Payments Platform", "Maps Infra", "Yard Experience", "Platform Core", "Finance", "People", "Sales", "Support"]
 people = ["Avery Chen", "Noor Haddad", "Mateo Silva", "Grace Obi", "Jonas Berg", "Mei Tanaka", "Ravi Iyer", "Elena Popescu", "Sam Ortiz", "Yara Nassar"]
@@ -179,4 +209,5 @@ for i in range(1, int(os.environ.get("N", "100")) + 1):
         paras.append(s)
     body = "\n\n".join(" ".join(paras[j:j+3]) for j in range(0, len(paras), 3))
     w(f"{kind}-{i:03d}.md", f"# {title}\nDate: 2026-{random.randint(1,11):02d}-{random.randint(1,28):02d}\n\n{body}")
-print(len(list(out.glob('*.md'))), "documents,", sum(len(f.read_text().split()) for f in out.glob('*.md')), "words")
+MANIFEST.write_text("\n".join(written) + "\n")
+print(len(written), "documents,", sum(len((out / n).read_text().split()) for n in written), "words")

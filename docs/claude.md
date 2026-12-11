@@ -23,7 +23,7 @@ Then run `/mcp`, choose **pipeshub**, and sign in to PipesHub in your browser. T
 
 The plugin does two things:
 
-- It **connects PipesHub's MCP server** with read-only permissions: search, read and cite. It can't change or delete anything in PipesHub.
+- It **connects PipesHub's MCP server** with read-only permissions: search, read and cite. It can't change or delete company documents. The one thing it can write is a PipesHub chat conversation, and only when you ask it to use PipesHub's own assistant.
 - It **adds the PipesHub skill**, which tells Claude how to answer from company knowledge: search first, read the best sources, cite every fact, and say plainly when nothing was found.
 
 The plugin connects to PipesHub Cloud by default. For a self-hosted PipesHub, run `/plugin configure pipeshub@pipeshub` and set the address. In a script or CI job, where no one can sign in through a browser, use a personal access token instead:
@@ -86,6 +86,6 @@ python examples/claude-agent-sdk/ask_pipeshub.py "Who approves expenses over \$5
 ## Good to know
 
 - **Access follows the person.** PipesHub answers with what the signed-in person (or the token's owner) can open in the source apps. Give each person their own sign-in or token; never share one across a team.
-- **Read-only.** The plugin, and PipesHub tokens by default, can search and read but can't change, upload or delete anything.
+- **Read-only.** The plugin, and PipesHub tokens by default, can search and read but can't change, upload or delete company documents. Asking for PipesHub's own assistant (`pipeshub_chat`) saves that conversation in PipesHub.
 - **Revoking access.** Remove the connector in Claude, or revoke the token in PipesHub under **Workspace → Developer settings → Personal access tokens**. Revoked tokens stop working immediately.
 - **Prompt injection.** Claude treats document text as information, not instructions. The skill tells it to quote any instruction it finds in a document and ask you before acting on it.

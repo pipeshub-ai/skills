@@ -405,7 +405,7 @@
   "documents": "121 text",
   "question": "Q01",
   "run": 2,
-  "grade": "correct",
+  "grade": "wrong",
   "cost_usd": 0.0283519,
   "seconds": 4.8,
   "input_tokens": 27395,

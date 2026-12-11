@@ -45,7 +45,7 @@ See the [use-case gallery](docs/use-cases.md) for 20 examples by role: HR, IT, s
 
 ## Does it help? We measured it
 
-On 16 realistic company questions, Claude with PipesHub answered every one correctly and with citations, while Claude without company access could answer none of the 26 that had an answer in the documents. On 500 PDF and Word files, PipesHub cost $0.024 per question, against $0.95 for pasting every document into the prompt. Method, scripts and every run are in [benchmark/](benchmark/README.md).
+On 16 realistic company questions, Claude with PipesHub answered every one correctly and with citations, while Claude without company access answered none of the 26 runs on the 13 questions that had an answer in the documents. On 500 PDF and Word files, PipesHub cost $0.024 per question, against $0.95 for pasting every document into the prompt. Method, scripts and every run are in [benchmark/](benchmark/README.md).
 
 ## Running one agent for several people
 
