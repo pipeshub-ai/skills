@@ -37,7 +37,7 @@ Costs are the API-equivalent figures Claude Code reports. They don't include Pip
   - 20 key documents.
   - Deliberate traps: a superseded travel policy next to the current one, another company's travel policy, last year's team directory, an unapproved draft, and meeting notes that float other numbers.
   - Filler documents with overlapping vocabulary.
-  - Two sizes: 120 documents as Markdown (`N=100` filler), and 500 documents converted to half PDF and half Word (`N=480` filler). Each folder also holds the other company's policy, so they contain 121 and 501 files; the labels "121 text" and "500 PDF/Word" in `runs.json` and `overrides.json` refer to these two sets.
+  - Two sizes: 120 documents as Markdown (`N=100` filler), and 500 documents converted alternately to PDF and Word, about half each (`N=480` filler). Each folder also holds the other company's policy, so they contain 121 and 501 files; the labels "121 text" and "500 PDF/Word" in `runs.json` and `overrides.json` refer to these two sets.
 - **Questions.** [`questions.json`](questions.json):
   - 4 look-ups where an outdated version exists;
   - 3 simple look-ups;
@@ -54,8 +54,9 @@ You need Claude Code (signed in), Python 3, LibreOffice (for PDF and Word files)
 OUT=corpus N=480 python3 make_corpus.py
 python3 md2html.py corpus html
 mkdir office
-soffice --headless --convert-to pdf --outdir office html/[a-m]*.html
-soffice --headless --convert-to "docx:MS Word 2007 XML" --outdir office html/[n-z]*.html
+# alternate formats by sorted file name: 1st PDF, 2nd Word, 3rd PDF, ...
+ls html/*.html | sort | awk 'NR % 2 == 1' | xargs soffice --headless --convert-to pdf --outdir office
+ls html/*.html | sort | awk 'NR % 2 == 0' | xargs soffice --headless --convert-to "docx:MS Word 2007 XML" --outdir office
 
 # 2. Upload the PDF and Word files to a PipesHub collection, then wait until indexing finishes
 
