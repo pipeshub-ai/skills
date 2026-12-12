@@ -10,6 +10,8 @@ Skills that teach AI agents to answer from your company's knowledge through [Pip
 
 The skill needs the PipesHub MCP server connected to your agent: `https://app.pipeshub.com/mcp` for PipesHub Cloud, or `https://<your-host>/mcp` for a self-hosted PipesHub. Sign in with OAuth, and request only the read-only scopes listed in the skill.
 
+No PipesHub account yet? Start a 14-day trial at [app.pipeshub.com](https://app.pipeshub.com) and connect at least one app before you connect your agent; see [Before you start](docs/claude.md#before-you-start).
+
 **Claude Code** (plugin: PipesHub connection and skill in one step)
 
 ```text
