@@ -17,6 +17,8 @@ You need a PipesHub account with at least one app connected, because Claude can 
 2. **Connect one app** where your answers live, such as Google Drive, Confluence or Slack. Each connector has a setup guide in [the PipesHub docs](https://docs.pipeshub.com).
 3. **Wait for indexing to finish**, then follow the steps for your Claude product below.
 
+If you create your PipesHub account during Claude's sign-in, PipesHub doesn't take you back to Claude afterwards, so the first connection doesn't finish. Start the sign-in again (in Claude Code, run `/mcp` again; in claude.ai, click **Connect** again) and click **Allow**.
+
 Self-hosting PipesHub? Replace `https://app.pipeshub.com` with your own address everywhere below.
 
 ## Claude Code
