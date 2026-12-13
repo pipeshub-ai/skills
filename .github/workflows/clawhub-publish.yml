@@ -1,0 +1,42 @@
+# Republishes skills/pipeshub to ClawHub (OpenClaw's skill registry) whenever it changes on main.
+#
+# One-time setup, after the first publish by hand (`clawhub skill publish ./skills/pipeshub ...`):
+#   1. Create a ClawHub token and save it as the repository secret CLAWHUB_TOKEN.
+#   2. Set the repository variable CLAWHUB_OWNER to the ClawHub publisher handle (for example `pipeshub`).
+# Until CLAWHUB_OWNER is set, this workflow does nothing.
+#
+# ClawHub skips unchanged content and gives each changed release the next patch version.
+# Run it by hand from the Actions tab to preview (dry run) or to publish now.
+name: Publish skill to ClawHub
+
+on:
+  push:
+    branches: [main]
+    paths: ['skills/pipeshub/**']
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview only, publish nothing
+        type: boolean
+        default: true
+
+permissions: {}
+
+concurrency:
+  group: clawhub-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ vars.CLAWHUB_OWNER != '' }}
+    permissions:
+      contents: read
+      id-token: write # the ClawHub workflow uses it to find its own source at the pinned commit
+    # Pinned to a commit: this job receives our ClawHub token. Bump the SHA deliberately.
+    uses: openclaw/clawhub/.github/workflows/skill-publish.yml@39f8bb765d82b65dd3041c920f600e77dddb1213
+    with:
+      skill_path: skills/pipeshub
+      owner: ${{ vars.CLAWHUB_OWNER }}
+      dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+    secrets:
+      clawhub_token: ${{ secrets.CLAWHUB_TOKEN }}
